@@ -134,8 +134,12 @@ class LRUBackend:
 
         updated = self.executor(agent_id, self._tasks.get(agent_id, {}),
                                 state, _spawn_child)
-        # Re-insert (may have been evicted by child spawns)
-        self._evict_if_needed()
+        # Re-insert (may have been evicted by child spawns). Make room only if the
+        # agent is not already resident: re-inserting a resident agent does not
+        # grow the cache, and evicting here would hold the cache one agent below
+        # capacity (round-3 audit).
+        if agent_id not in self._cache:
+            self._evict_if_needed()
         self._cache[agent_id] = updated
         return updated
 
@@ -340,7 +344,12 @@ class LRUSummaryBackend:
 
         updated = self.executor(agent_id, self._tasks.get(agent_id, {}),
                                 state, _spawn_child)
-        self._evict_if_needed()
+        # Re-insert (may have been evicted by child spawns). Make room only if the
+        # agent is not already resident: re-inserting a resident agent does not
+        # grow the cache, and evicting here would hold the cache one agent below
+        # capacity (round-3 audit).
+        if agent_id not in self._cache:
+            self._evict_if_needed()
         self._cache[agent_id] = updated
         return updated
 
@@ -446,7 +455,11 @@ class TieredMemoryBackend:
 
         updated = self.executor(agent_id, self._tasks.get(agent_id, {}),
                                 state, _spawn_child)
-        self._evict_if_needed()
+        # Make room only if the agent is not already resident: re-inserting a
+        # resident agent does not grow the cache, and evicting here would hold
+        # the cache one agent below capacity (round-3 audit).
+        if agent_id not in self._hot:
+            self._evict_if_needed()
         self._hot[agent_id] = updated
         return updated
 
@@ -640,7 +653,12 @@ class LRUSummaryAWBackend:
 
         updated = self.executor(agent_id, self._tasks.get(agent_id, {}),
                                 state, _spawn_child)
-        self._evict_if_needed()
+        # Re-insert (may have been evicted by child spawns). Make room only if the
+        # agent is not already resident: re-inserting a resident agent does not
+        # grow the cache, and evicting here would hold the cache one agent below
+        # capacity (round-3 audit).
+        if agent_id not in self._cache:
+            self._evict_if_needed()
         self._cache[agent_id] = updated
         return updated
 
@@ -752,7 +770,12 @@ class LRUPinBackend:
 
         updated = self.executor(agent_id, self._tasks.get(agent_id, {}),
                                 state, _spawn_child)
-        self._evict_if_needed()
+        # Re-insert (may have been evicted by child spawns). Make room only if the
+        # agent is not already resident: re-inserting a resident agent does not
+        # grow the cache, and evicting here would hold the cache one agent below
+        # capacity (round-3 audit).
+        if agent_id not in self._cache:
+            self._evict_if_needed()
         self._cache[agent_id] = updated
         return updated
 
@@ -858,7 +881,12 @@ class LRUSummaryAWPinBackend:
 
         updated = self.executor(agent_id, self._tasks.get(agent_id, {}),
                                 state, _spawn_child)
-        self._evict_if_needed()
+        # Re-insert (may have been evicted by child spawns). Make room only if the
+        # agent is not already resident: re-inserting a resident agent does not
+        # grow the cache, and evicting here would hold the cache one agent below
+        # capacity (round-3 audit).
+        if agent_id not in self._cache:
+            self._evict_if_needed()
         self._cache[agent_id] = updated
         return updated
 

@@ -1,0 +1,326 @@
+[
+  {
+    "backend": "bic-full",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 4,
+      "response_tokens": 512,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 121,
+      "tree_depth": 4,
+      "elapsed_seconds": 0.078,
+      "answer_length": 9295,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 57859895,
+      "run_peak_bytes": 867709,
+      "final_size": 30,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 124769,
+          "peak_bytes": 132138
+        },
+        {
+          "step": 100,
+          "current_bytes": 249183,
+          "peak_bytes": 254756
+        },
+        {
+          "step": 150,
+          "current_bytes": 417397,
+          "peak_bytes": 424590
+        },
+        {
+          "step": 200,
+          "current_bytes": 588172,
+          "peak_bytes": 610795
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 121,
+        "total_s": 0.01671,
+        "mean_s": 0.000138,
+        "min_s": 4.4e-05,
+        "max_s": 0.00062
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 121,
+        "total_s": 0.058318,
+        "mean_s": 0.000482,
+        "min_s": 0.000376,
+        "max_s": 0.001114
+      },
+      "query": {
+        "operation": "query",
+        "count": 123,
+        "total_s": 0.00212,
+        "mean_s": 1.7e-05,
+        "min_s": 1e-06,
+        "max_s": 5.3e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.2479,
+      "query_success_rate": 1.0,
+      "nonempty_success_rate": 1.0,
+      "reconstruction_quality": 0.634,
+      "semantic_reconstruction_quality": 0.9614,
+      "info_preservation_ratio": 0.6159
+    },
+    "evictions": 196,
+    "text_pairs": []
+  },
+  {
+    "backend": "bic-no-hilbert",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 4,
+      "response_tokens": 512,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 121,
+      "tree_depth": 4,
+      "elapsed_seconds": 0.1,
+      "answer_length": 9295,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 5817034,
+      "run_peak_bytes": 881453,
+      "final_size": 30,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 109985,
+          "peak_bytes": 117354
+        },
+        {
+          "step": 100,
+          "current_bytes": 260783,
+          "peak_bytes": 266500
+        },
+        {
+          "step": 150,
+          "current_bytes": 329997,
+          "peak_bytes": 408205
+        },
+        {
+          "step": 200,
+          "current_bytes": 601572,
+          "peak_bytes": 608765
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 121,
+        "total_s": 0.020691,
+        "mean_s": 0.000171,
+        "min_s": 3.5e-05,
+        "max_s": 0.00169
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 121,
+        "total_s": 0.075831,
+        "mean_s": 0.000627,
+        "min_s": 0.000375,
+        "max_s": 0.001475
+      },
+      "query": {
+        "operation": "query",
+        "count": 123,
+        "total_s": 0.00194,
+        "mean_s": 1.6e-05,
+        "min_s": 1e-06,
+        "max_s": 4.3e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.2479,
+      "query_success_rate": 1.0,
+      "nonempty_success_rate": 1.0,
+      "reconstruction_quality": 0.634,
+      "semantic_reconstruction_quality": 0.9614,
+      "info_preservation_ratio": 0.6159
+    },
+    "evictions": 196,
+    "text_pairs": []
+  },
+  {
+    "backend": "bic-no-summary",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 4,
+      "response_tokens": 512,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 121,
+      "tree_depth": 4,
+      "elapsed_seconds": 0.0695,
+      "answer_length": 9295,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 1021025,
+      "run_peak_bytes": 802837,
+      "final_size": 30,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 104145,
+          "peak_bytes": 111514
+        },
+        {
+          "step": 100,
+          "current_bytes": 242503,
+          "peak_bytes": 248164
+        },
+        {
+          "step": 150,
+          "current_bytes": 394429,
+          "peak_bytes": 401622
+        },
+        {
+          "step": 200,
+          "current_bytes": 531348,
+          "peak_bytes": 538541
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 121,
+        "total_s": 0.013077,
+        "mean_s": 0.000108,
+        "min_s": 3.3e-05,
+        "max_s": 0.000393
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 121,
+        "total_s": 0.054223,
+        "mean_s": 0.000448,
+        "min_s": 0.000368,
+        "max_s": 0.001983
+      },
+      "query": {
+        "operation": "query",
+        "count": 123,
+        "total_s": 0.000559,
+        "mean_s": 5e-06,
+        "min_s": 1e-06,
+        "max_s": 1.3e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.2479,
+      "query_success_rate": 1.0,
+      "nonempty_success_rate": 0.2479,
+      "reconstruction_quality": 0.2479,
+      "semantic_reconstruction_quality": 0.2479,
+      "info_preservation_ratio": 0.6159
+    },
+    "evictions": 196,
+    "text_pairs": []
+  },
+  {
+    "backend": "bic-minimal",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 4,
+      "response_tokens": 512,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 121,
+      "tree_depth": 4,
+      "elapsed_seconds": 0.0698,
+      "answer_length": 9295,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 1041826,
+      "run_peak_bytes": 824341,
+      "final_size": 30,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 104065,
+          "peak_bytes": 111434
+        },
+        {
+          "step": 100,
+          "current_bytes": 242391,
+          "peak_bytes": 248052
+        },
+        {
+          "step": 150,
+          "current_bytes": 400909,
+          "peak_bytes": 408102
+        },
+        {
+          "step": 200,
+          "current_bytes": 552892,
+          "peak_bytes": 560085
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 121,
+        "total_s": 0.014307,
+        "mean_s": 0.000118,
+        "min_s": 3.4e-05,
+        "max_s": 0.001393
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 121,
+        "total_s": 0.053167,
+        "mean_s": 0.000439,
+        "min_s": 0.000371,
+        "max_s": 0.000745
+      },
+      "query": {
+        "operation": "query",
+        "count": 123,
+        "total_s": 0.000556,
+        "mean_s": 5e-06,
+        "min_s": 1e-06,
+        "max_s": 1.3e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.2479,
+      "query_success_rate": 1.0,
+      "nonempty_success_rate": 0.2479,
+      "reconstruction_quality": 0.2479,
+      "semantic_reconstruction_quality": 0.2479,
+      "info_preservation_ratio": 0.6159
+    },
+    "evictions": 196,
+    "text_pairs": []
+  }
+]

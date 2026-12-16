@@ -196,3 +196,36 @@ def test_unbounded_is_exact_ceiling_and_empty_scores_zero():
     q = run_instrumented("unbounded", make_backend("unbounded"), cfg).to_dict()["quality"]  # noop: no text stored
     assert q["semantic_reconstruction_quality"] == 0.0
     assert q["nonempty_success_rate"] == 0.0
+
+
+def test_query_success_uses_the_same_n_queries_as_quality():
+    """Round-3 review (R7): Success was divided by N + 2 because the task
+    runner's two root queries were counted. All three rates now share N."""
+    from experiments.baselines import make_backend
+    from experiments.harness import run_instrumented
+    from experiments.research_decomposition import TaskConfig, research_executor
+
+    cfg = TaskConfig(branching_factor=3, max_depth=3, seed=1)  # 40 agents
+    for name in ("lru", "lru-pin", "lru-summary-aw-pin", "bic"):
+        m = run_instrumented(name, make_backend(name, capacity=8, executor=research_executor),
+                             cfg, log_text_pairs=True)
+        n = len(m.text_pairs)
+        assert n == 40
+        answered = sum(p["category"] != "lost" for p in m.text_pairs) / n
+        assert abs(m.query_success_rate - answered) < 1e-9
+        assert m.nonempty_success_rate <= m.query_success_rate + 1e-9
+
+
+def test_lru_family_holds_exactly_capacity_at_the_end():
+    """Round-3 audit: re-inserting a resident agent after it executed evicted
+    one agent too many, leaving LRU-family caches at M - 1 (e.g. 31 of 32)."""
+    from experiments.baselines import make_backend
+    from experiments.harness import run_instrumented
+    from experiments.research_decomposition import TaskConfig, research_executor
+
+    cfg = TaskConfig(branching_factor=3, max_depth=3, seed=1)  # 40 agents
+    for name in ("lru", "lru-summary", "lru-summary-aw", "lru-pin", "lru-summary-aw-pin", "tiered"):
+        for cap in (8, 16, 32):
+            be = make_backend(name, capacity=cap, executor=research_executor)
+            run_instrumented(name, be, cfg)
+            assert be.memory_size == cap, (name, cap, be.memory_size)

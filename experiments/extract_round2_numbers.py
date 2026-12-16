@@ -12,11 +12,13 @@ from pathlib import Path
 from scipy import stats
 
 R = Path(__file__).resolve().parent / "results"
+import os
+RUNS = os.environ.get("RUNS_DIR", "round2")
 SEM = "semantic_reconstruction_quality"
 
 
 def load(pattern):
-    return [json.loads(l) for f in sorted(glob.glob(str(R / "round2" / pattern)))
+    return [json.loads(l) for f in sorted(glob.glob(str(R / RUNS / pattern)))
             for l in open(f) if l.strip()]
 
 
@@ -109,7 +111,7 @@ table("Coding pilot (13 agents, 3 seeds)", cp,
 for c in (2, 4, 8):
     print(f"- cache {c}: bic-aw vs combined: {paired(cp[('bic-aw', c)], cp[('lru-summary-aw-pin', c)])}")
 
-S = R / "synthetic_fixed"
+S = R / os.environ.get("SYN_DIR", "synthetic_fixed")
 print("\n## Synthetic quality vs cache (N=121, both fixes)\n")
 q = json.loads((S / "experiment_2_quality.json").read_text())
 caches = [8, 16, 32, 64, 128, 256]

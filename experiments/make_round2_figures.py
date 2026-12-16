@@ -8,6 +8,7 @@ Run from the repository root:  python experiments/make_round2_figures.py
 Writes PDF and PNG to figures/round2/.
 """
 import glob
+import os
 import json
 import statistics as st
 from pathlib import Path
@@ -46,7 +47,7 @@ def label_end(ax, x, y, text, color):
 
 
 def quality_vs_cache():
-    recs = [json.loads(l) for f in glob.glob(str(RESULTS / "round2" / "sweep.*.jsonl"))
+    recs = [json.loads(l) for f in glob.glob(str(RESULTS / os.environ.get("RUNS_DIR", "round2") / "sweep.*.jsonl"))
             for l in open(f)]
     caches = [8, 16, 32]
     fig, ax = plt.subplots(figsize=(3.5, 2.6))

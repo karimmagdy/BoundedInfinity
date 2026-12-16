@@ -187,6 +187,15 @@ class InstrumentedBackend:
     def terminate(self, agent_id: str) -> None:
         self._inner.terminate(agent_id)
 
+    def reset_query_counters(self) -> None:
+        """Forget queries made while the task ran (the task runner queries the
+        root twice to assemble its final answer), so that query success and
+        cache-hit rate are computed over the N post-run queries, the same
+        denominator as reconstruction quality and the non-empty rate."""
+        self._queries_total = 0
+        self._queries_hit = 0
+        self._queries_cached = 0
+
     @property
     def cache_hit_rate(self) -> float:
         if self._queries_total == 0:
@@ -360,7 +369,10 @@ def run_instrumented(
     # peak and say nothing about the backend's working-state memory.
     _, run_peak_mem = tracemalloc.get_traced_memory()
 
-    # Measure reconstruction quality (query every agent)
+    # Measure reconstruction quality (query every agent). Success and hit
+    # rate are reported over these N queries only (round-3 audit: they were
+    # previously divided by N + 2 because the runner's own root queries counted).
+    instrumented.reset_query_counters()
     pairs: list[dict[str, Any]] = []
     recon_quality, semantic_quality = measure_reconstruction_quality(
         instrumented, task_result.agent_answers, pairs_out=pairs,

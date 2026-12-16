@@ -1,0 +1,5014 @@
+[
+  {
+    "backend": "bic",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 7,
+      "response_tokens": 256,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 3280,
+      "tree_depth": 7,
+      "elapsed_seconds": 2.8929,
+      "answer_length": 9295,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 344886857,
+      "run_peak_bytes": 19655520,
+      "final_size": 64,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 110553,
+          "peak_bytes": 117898
+        },
+        {
+          "step": 100,
+          "current_bytes": 237487,
+          "peak_bytes": 243180
+        },
+        {
+          "step": 150,
+          "current_bytes": 364077,
+          "peak_bytes": 371446
+        },
+        {
+          "step": 200,
+          "current_bytes": 526220,
+          "peak_bytes": 531380
+        },
+        {
+          "step": 250,
+          "current_bytes": 589071,
+          "peak_bytes": 612046
+        },
+        {
+          "step": 300,
+          "current_bytes": 730971,
+          "peak_bytes": 736520
+        },
+        {
+          "step": 350,
+          "current_bytes": 877943,
+          "peak_bytes": 885136
+        },
+        {
+          "step": 400,
+          "current_bytes": 895903,
+          "peak_bytes": 936233
+        },
+        {
+          "step": 450,
+          "current_bytes": 1048399,
+          "peak_bytes": 1055592
+        },
+        {
+          "step": 500,
+          "current_bytes": 1196019,
+          "peak_bytes": 1201659
+        },
+        {
+          "step": 550,
+          "current_bytes": 1208671,
+          "peak_bytes": 1256331
+        },
+        {
+          "step": 600,
+          "current_bytes": 1331442,
+          "peak_bytes": 1337043
+        },
+        {
+          "step": 650,
+          "current_bytes": 1474477,
+          "peak_bytes": 1481670
+        },
+        {
+          "step": 700,
+          "current_bytes": 1483876,
+          "peak_bytes": 1584904
+        },
+        {
+          "step": 750,
+          "current_bytes": 1621565,
+          "peak_bytes": 1628758
+        },
+        {
+          "step": 800,
+          "current_bytes": 1753449,
+          "peak_bytes": 1759086
+        },
+        {
+          "step": 850,
+          "current_bytes": 1768751,
+          "peak_bytes": 1895917
+        },
+        {
+          "step": 900,
+          "current_bytes": 1900307,
+          "peak_bytes": 1905950
+        },
+        {
+          "step": 950,
+          "current_bytes": 2048765,
+          "peak_bytes": 2055958
+        },
+        {
+          "step": 1000,
+          "current_bytes": 2182508,
+          "peak_bytes": 2188155
+        },
+        {
+          "step": 1050,
+          "current_bytes": 2189210,
+          "peak_bytes": 2215593
+        },
+        {
+          "step": 1100,
+          "current_bytes": 2322184,
+          "peak_bytes": 2327831
+        },
+        {
+          "step": 1150,
+          "current_bytes": 2458867,
+          "peak_bytes": 2466060
+        },
+        {
+          "step": 1200,
+          "current_bytes": 2456344,
+          "peak_bytes": 2532455
+        },
+        {
+          "step": 1250,
+          "current_bytes": 2601649,
+          "peak_bytes": 2608842
+        },
+        {
+          "step": 1300,
+          "current_bytes": 2729125,
+          "peak_bytes": 2734766
+        },
+        {
+          "step": 1350,
+          "current_bytes": 2725757,
+          "peak_bytes": 2859645
+        },
+        {
+          "step": 1400,
+          "current_bytes": 2867969,
+          "peak_bytes": 2873586
+        },
+        {
+          "step": 1450,
+          "current_bytes": 3005166,
+          "peak_bytes": 3012391
+        },
+        {
+          "step": 1500,
+          "current_bytes": 3133378,
+          "peak_bytes": 3138882
+        },
+        {
+          "step": 1550,
+          "current_bytes": 3129439,
+          "peak_bytes": 3208190
+        },
+        {
+          "step": 1600,
+          "current_bytes": 3258036,
+          "peak_bytes": 3263563
+        },
+        {
+          "step": 1650,
+          "current_bytes": 3393239,
+          "peak_bytes": 3400432
+        },
+        {
+          "step": 1700,
+          "current_bytes": 3519447,
+          "peak_bytes": 3524958
+        },
+        {
+          "step": 1750,
+          "current_bytes": 3525194,
+          "peak_bytes": 3552127
+        },
+        {
+          "step": 1800,
+          "current_bytes": 3656023,
+          "peak_bytes": 3661539
+        },
+        {
+          "step": 1850,
+          "current_bytes": 3817567,
+          "peak_bytes": 3824760
+        },
+        {
+          "step": 1900,
+          "current_bytes": 3810734,
+          "peak_bytes": 3913541
+        },
+        {
+          "step": 1950,
+          "current_bytes": 3946272,
+          "peak_bytes": 3953465
+        },
+        {
+          "step": 2000,
+          "current_bytes": 4070880,
+          "peak_bytes": 4076393
+        },
+        {
+          "step": 2050,
+          "current_bytes": 4213465,
+          "peak_bytes": 4220658
+        },
+        {
+          "step": 2100,
+          "current_bytes": 4206657,
+          "peak_bytes": 4249123
+        },
+        {
+          "step": 2150,
+          "current_bytes": 4336287,
+          "peak_bytes": 4343480
+        },
+        {
+          "step": 2200,
+          "current_bytes": 4457223,
+          "peak_bytes": 4462717
+        },
+        {
+          "step": 2250,
+          "current_bytes": 4465238,
+          "peak_bytes": 4590682
+        },
+        {
+          "step": 2300,
+          "current_bytes": 4595335,
+          "peak_bytes": 4600849
+        },
+        {
+          "step": 2350,
+          "current_bytes": 4724178,
+          "peak_bytes": 4731371
+        },
+        {
+          "step": 2400,
+          "current_bytes": 4850134,
+          "peak_bytes": 4855629
+        },
+        {
+          "step": 2450,
+          "current_bytes": 4856581,
+          "peak_bytes": 4938697
+        },
+        {
+          "step": 2500,
+          "current_bytes": 4984633,
+          "peak_bytes": 4990141
+        },
+        {
+          "step": 2550,
+          "current_bytes": 5113455,
+          "peak_bytes": 5120648
+        },
+        {
+          "step": 2600,
+          "current_bytes": 5242298,
+          "peak_bytes": 5247789
+        },
+        {
+          "step": 2650,
+          "current_bytes": 5242295,
+          "peak_bytes": 5287374
+        },
+        {
+          "step": 2700,
+          "current_bytes": 5371911,
+          "peak_bytes": 5377462
+        },
+        {
+          "step": 2750,
+          "current_bytes": 5523759,
+          "peak_bytes": 5530952
+        },
+        {
+          "step": 2800,
+          "current_bytes": 5526847,
+          "peak_bytes": 5641899
+        },
+        {
+          "step": 2850,
+          "current_bytes": 5660111,
+          "peak_bytes": 5667304
+        },
+        {
+          "step": 2900,
+          "current_bytes": 5783057,
+          "peak_bytes": 5788569
+        },
+        {
+          "step": 2950,
+          "current_bytes": 5915751,
+          "peak_bytes": 5922944
+        },
+        {
+          "step": 3000,
+          "current_bytes": 5901883,
+          "peak_bytes": 6000831
+        },
+        {
+          "step": 3050,
+          "current_bytes": 6040160,
+          "peak_bytes": 6047353
+        },
+        {
+          "step": 3100,
+          "current_bytes": 6169947,
+          "peak_bytes": 6175462
+        },
+        {
+          "step": 3150,
+          "current_bytes": 6298704,
+          "peak_bytes": 6305897
+        },
+        {
+          "step": 3200,
+          "current_bytes": 6299133,
+          "peak_bytes": 6346567
+        },
+        {
+          "step": 3250,
+          "current_bytes": 6436677,
+          "peak_bytes": 6443870
+        },
+        {
+          "step": 3300,
+          "current_bytes": 6564263,
+          "peak_bytes": 6569782
+        },
+        {
+          "step": 3350,
+          "current_bytes": 6560735,
+          "peak_bytes": 6681907
+        },
+        {
+          "step": 3400,
+          "current_bytes": 6694088,
+          "peak_bytes": 6699591
+        },
+        {
+          "step": 3450,
+          "current_bytes": 6829190,
+          "peak_bytes": 6836383
+        },
+        {
+          "step": 3500,
+          "current_bytes": 6954453,
+          "peak_bytes": 6959938
+        },
+        {
+          "step": 3550,
+          "current_bytes": 6952363,
+          "peak_bytes": 7012800
+        },
+        {
+          "step": 3600,
+          "current_bytes": 7088310,
+          "peak_bytes": 7093812
+        },
+        {
+          "step": 3650,
+          "current_bytes": 7276516,
+          "peak_bytes": 7296536
+        },
+        {
+          "step": 3700,
+          "current_bytes": 7402767,
+          "peak_bytes": 7408266
+        },
+        {
+          "step": 3750,
+          "current_bytes": 7397698,
+          "peak_bytes": 7415996
+        },
+        {
+          "step": 3800,
+          "current_bytes": 7526790,
+          "peak_bytes": 7532290
+        },
+        {
+          "step": 3850,
+          "current_bytes": 7658765,
+          "peak_bytes": 7665958
+        },
+        {
+          "step": 3900,
+          "current_bytes": 7658967,
+          "peak_bytes": 7759532
+        },
+        {
+          "step": 3950,
+          "current_bytes": 7787808,
+          "peak_bytes": 7795001
+        },
+        {
+          "step": 4000,
+          "current_bytes": 7918753,
+          "peak_bytes": 7924241
+        },
+        {
+          "step": 4050,
+          "current_bytes": 8056795,
+          "peak_bytes": 8064020
+        },
+        {
+          "step": 4100,
+          "current_bytes": 8056844,
+          "peak_bytes": 8091675
+        },
+        {
+          "step": 4150,
+          "current_bytes": 8187215,
+          "peak_bytes": 8194408
+        },
+        {
+          "step": 4200,
+          "current_bytes": 8318611,
+          "peak_bytes": 8324118
+        },
+        {
+          "step": 4250,
+          "current_bytes": 8322256,
+          "peak_bytes": 8410559
+        },
+        {
+          "step": 4300,
+          "current_bytes": 8452925,
+          "peak_bytes": 8458416
+        },
+        {
+          "step": 4350,
+          "current_bytes": 8577654,
+          "peak_bytes": 8584847
+        },
+        {
+          "step": 4400,
+          "current_bytes": 8791834,
+          "peak_bytes": 8799027
+        },
+        {
+          "step": 4450,
+          "current_bytes": 8937680,
+          "peak_bytes": 9033982
+        },
+        {
+          "step": 4500,
+          "current_bytes": 9216751,
+          "peak_bytes": 9223944
+        },
+        {
+          "step": 4550,
+          "current_bytes": 9494105,
+          "peak_bytes": 9501298
+        },
+        {
+          "step": 4600,
+          "current_bytes": 9774476,
+          "peak_bytes": 9781669
+        },
+        {
+          "step": 4650,
+          "current_bytes": 10080449,
+          "peak_bytes": 10087642
+        },
+        {
+          "step": 4700,
+          "current_bytes": 10357960,
+          "peak_bytes": 10365153
+        },
+        {
+          "step": 4750,
+          "current_bytes": 10645021,
+          "peak_bytes": 10652214
+        },
+        {
+          "step": 4800,
+          "current_bytes": 10749465,
+          "peak_bytes": 10756658
+        },
+        {
+          "step": 4850,
+          "current_bytes": 11031208,
+          "peak_bytes": 11038401
+        },
+        {
+          "step": 4900,
+          "current_bytes": 11311048,
+          "peak_bytes": 11318241
+        },
+        {
+          "step": 4950,
+          "current_bytes": 11587310,
+          "peak_bytes": 11594503
+        },
+        {
+          "step": 5000,
+          "current_bytes": 11867131,
+          "peak_bytes": 11874324
+        },
+        {
+          "step": 5050,
+          "current_bytes": 12146966,
+          "peak_bytes": 12154159
+        },
+        {
+          "step": 5100,
+          "current_bytes": 12242544,
+          "peak_bytes": 12372564
+        },
+        {
+          "step": 5150,
+          "current_bytes": 12523182,
+          "peak_bytes": 12530375
+        },
+        {
+          "step": 5200,
+          "current_bytes": 12801742,
+          "peak_bytes": 12808935
+        },
+        {
+          "step": 5250,
+          "current_bytes": 13082854,
+          "peak_bytes": 13090047
+        },
+        {
+          "step": 5300,
+          "current_bytes": 13361731,
+          "peak_bytes": 13368924
+        },
+        {
+          "step": 5350,
+          "current_bytes": 13638665,
+          "peak_bytes": 13645858
+        },
+        {
+          "step": 5400,
+          "current_bytes": 13917211,
+          "peak_bytes": 13924404
+        },
+        {
+          "step": 5450,
+          "current_bytes": 14001995,
+          "peak_bytes": 14059041
+        },
+        {
+          "step": 5500,
+          "current_bytes": 14280241,
+          "peak_bytes": 14287434
+        },
+        {
+          "step": 5550,
+          "current_bytes": 14559765,
+          "peak_bytes": 14566958
+        },
+        {
+          "step": 5600,
+          "current_bytes": 14837625,
+          "peak_bytes": 14844818
+        },
+        {
+          "step": 5650,
+          "current_bytes": 15118909,
+          "peak_bytes": 15126102
+        },
+        {
+          "step": 5700,
+          "current_bytes": 15398233,
+          "peak_bytes": 15405426
+        },
+        {
+          "step": 5750,
+          "current_bytes": 15675115,
+          "peak_bytes": 15682308
+        },
+        {
+          "step": 5800,
+          "current_bytes": 15763089,
+          "peak_bytes": 15770282
+        },
+        {
+          "step": 5850,
+          "current_bytes": 16043166,
+          "peak_bytes": 16050359
+        },
+        {
+          "step": 5900,
+          "current_bytes": 16319704,
+          "peak_bytes": 16326897
+        },
+        {
+          "step": 5950,
+          "current_bytes": 16594597,
+          "peak_bytes": 16601790
+        },
+        {
+          "step": 6000,
+          "current_bytes": 16871663,
+          "peak_bytes": 16878856
+        },
+        {
+          "step": 6050,
+          "current_bytes": 17203608,
+          "peak_bytes": 17210801
+        },
+        {
+          "step": 6100,
+          "current_bytes": 17481950,
+          "peak_bytes": 17489143
+        },
+        {
+          "step": 6150,
+          "current_bytes": 17573763,
+          "peak_bytes": 17580956
+        },
+        {
+          "step": 6200,
+          "current_bytes": 17852033,
+          "peak_bytes": 17859226
+        },
+        {
+          "step": 6250,
+          "current_bytes": 18132630,
+          "peak_bytes": 18139823
+        },
+        {
+          "step": 6300,
+          "current_bytes": 18412269,
+          "peak_bytes": 18419462
+        },
+        {
+          "step": 6350,
+          "current_bytes": 18687641,
+          "peak_bytes": 18694834
+        },
+        {
+          "step": 6400,
+          "current_bytes": 18959616,
+          "peak_bytes": 18966809
+        },
+        {
+          "step": 6450,
+          "current_bytes": 19238369,
+          "peak_bytes": 19245562
+        },
+        {
+          "step": 6500,
+          "current_bytes": 19312997,
+          "peak_bytes": 19320190
+        },
+        {
+          "step": 6550,
+          "current_bytes": 19586472,
+          "peak_bytes": 19593665
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 3280,
+        "total_s": 1.133565,
+        "mean_s": 0.000346,
+        "min_s": 4.3e-05,
+        "max_s": 0.003911
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 3280,
+        "total_s": 1.667694,
+        "mean_s": 0.000508,
+        "min_s": 0.000368,
+        "max_s": 0.002791
+      },
+      "query": {
+        "operation": "query",
+        "count": 3282,
+        "total_s": 0.093127,
+        "mean_s": 2.8e-05,
+        "min_s": 2e-06,
+        "max_s": 0.000134
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.0195,
+      "query_success_rate": 1.0,
+      "nonempty_success_rate": 1.0,
+      "reconstruction_quality": 0.4657,
+      "semantic_reconstruction_quality": 0.9464,
+      "info_preservation_ratio": 0.5479
+    },
+    "evictions": 6456,
+    "text_pairs": []
+  },
+  {
+    "backend": "lru",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 7,
+      "response_tokens": 256,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 3280,
+      "tree_depth": 7,
+      "elapsed_seconds": 1.3419,
+      "answer_length": 9196,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 19329584,
+      "run_peak_bytes": 17911775,
+      "final_size": 64,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 81477,
+          "peak_bytes": 88846
+        },
+        {
+          "step": 100,
+          "current_bytes": 161533,
+          "peak_bytes": 168106
+        },
+        {
+          "step": 150,
+          "current_bytes": 246472,
+          "peak_bytes": 253841
+        },
+        {
+          "step": 200,
+          "current_bytes": 322482,
+          "peak_bytes": 329020
+        },
+        {
+          "step": 250,
+          "current_bytes": 405836,
+          "peak_bytes": 413205
+        },
+        {
+          "step": 300,
+          "current_bytes": 481468,
+          "peak_bytes": 488035
+        },
+        {
+          "step": 350,
+          "current_bytes": 563863,
+          "peak_bytes": 571232
+        },
+        {
+          "step": 400,
+          "current_bytes": 639613,
+          "peak_bytes": 646198
+        },
+        {
+          "step": 450,
+          "current_bytes": 719635,
+          "peak_bytes": 727004
+        },
+        {
+          "step": 500,
+          "current_bytes": 801793,
+          "peak_bytes": 808387
+        },
+        {
+          "step": 550,
+          "current_bytes": 882050,
+          "peak_bytes": 889419
+        },
+        {
+          "step": 600,
+          "current_bytes": 957820,
+          "peak_bytes": 964375
+        },
+        {
+          "step": 650,
+          "current_bytes": 1038242,
+          "peak_bytes": 1045611
+        },
+        {
+          "step": 700,
+          "current_bytes": 1116723,
+          "peak_bytes": 1123320
+        },
+        {
+          "step": 750,
+          "current_bytes": 1197014,
+          "peak_bytes": 1204383
+        },
+        {
+          "step": 800,
+          "current_bytes": 1272381,
+          "peak_bytes": 1278972
+        },
+        {
+          "step": 850,
+          "current_bytes": 1352931,
+          "peak_bytes": 1360300
+        },
+        {
+          "step": 900,
+          "current_bytes": 1428442,
+          "peak_bytes": 1435039
+        },
+        {
+          "step": 950,
+          "current_bytes": 1521950,
+          "peak_bytes": 1529319
+        },
+        {
+          "step": 1000,
+          "current_bytes": 1597184,
+          "peak_bytes": 1603785
+        },
+        {
+          "step": 1050,
+          "current_bytes": 1678019,
+          "peak_bytes": 1685388
+        },
+        {
+          "step": 1100,
+          "current_bytes": 1753416,
+          "peak_bytes": 1760013
+        },
+        {
+          "step": 1150,
+          "current_bytes": 1833783,
+          "peak_bytes": 1841152
+        },
+        {
+          "step": 1200,
+          "current_bytes": 1909950,
+          "peak_bytes": 1916532
+        },
+        {
+          "step": 1250,
+          "current_bytes": 1990219,
+          "peak_bytes": 1997588
+        },
+        {
+          "step": 1300,
+          "current_bytes": 2066098,
+          "peak_bytes": 2072693
+        },
+        {
+          "step": 1350,
+          "current_bytes": 2147042,
+          "peak_bytes": 2154411
+        },
+        {
+          "step": 1400,
+          "current_bytes": 2228942,
+          "peak_bytes": 2235515
+        },
+        {
+          "step": 1450,
+          "current_bytes": 2309020,
+          "peak_bytes": 2316389
+        },
+        {
+          "step": 1500,
+          "current_bytes": 2384294,
+          "peak_bytes": 2390870
+        },
+        {
+          "step": 1550,
+          "current_bytes": 2464999,
+          "peak_bytes": 2472368
+        },
+        {
+          "step": 1600,
+          "current_bytes": 2540277,
+          "peak_bytes": 2546880
+        },
+        {
+          "step": 1650,
+          "current_bytes": 2620377,
+          "peak_bytes": 2627746
+        },
+        {
+          "step": 1700,
+          "current_bytes": 2695862,
+          "peak_bytes": 2702441
+        },
+        {
+          "step": 1750,
+          "current_bytes": 2776832,
+          "peak_bytes": 2784201
+        },
+        {
+          "step": 1800,
+          "current_bytes": 2852708,
+          "peak_bytes": 2859296
+        },
+        {
+          "step": 1850,
+          "current_bytes": 2958517,
+          "peak_bytes": 2965886
+        },
+        {
+          "step": 1900,
+          "current_bytes": 3033866,
+          "peak_bytes": 3040417
+        },
+        {
+          "step": 1950,
+          "current_bytes": 3114796,
+          "peak_bytes": 3122165
+        },
+        {
+          "step": 2000,
+          "current_bytes": 3190263,
+          "peak_bytes": 3196840
+        },
+        {
+          "step": 2050,
+          "current_bytes": 3270228,
+          "peak_bytes": 3277597
+        },
+        {
+          "step": 2100,
+          "current_bytes": 3345815,
+          "peak_bytes": 3352397
+        },
+        {
+          "step": 2150,
+          "current_bytes": 3425771,
+          "peak_bytes": 3433140
+        },
+        {
+          "step": 2200,
+          "current_bytes": 3501322,
+          "peak_bytes": 3507892
+        },
+        {
+          "step": 2250,
+          "current_bytes": 3582397,
+          "peak_bytes": 3589766
+        },
+        {
+          "step": 2300,
+          "current_bytes": 3657774,
+          "peak_bytes": 3664356
+        },
+        {
+          "step": 2350,
+          "current_bytes": 3738055,
+          "peak_bytes": 3745424
+        },
+        {
+          "step": 2400,
+          "current_bytes": 3813821,
+          "peak_bytes": 3820388
+        },
+        {
+          "step": 2450,
+          "current_bytes": 3893301,
+          "peak_bytes": 3900670
+        },
+        {
+          "step": 2500,
+          "current_bytes": 3969788,
+          "peak_bytes": 3976372
+        },
+        {
+          "step": 2550,
+          "current_bytes": 4049720,
+          "peak_bytes": 4057089
+        },
+        {
+          "step": 2600,
+          "current_bytes": 4124588,
+          "peak_bytes": 4131147
+        },
+        {
+          "step": 2650,
+          "current_bytes": 4204850,
+          "peak_bytes": 4212219
+        },
+        {
+          "step": 2700,
+          "current_bytes": 4280405,
+          "peak_bytes": 4286996
+        },
+        {
+          "step": 2750,
+          "current_bytes": 4373682,
+          "peak_bytes": 4381051
+        },
+        {
+          "step": 2800,
+          "current_bytes": 4449071,
+          "peak_bytes": 4455612
+        },
+        {
+          "step": 2850,
+          "current_bytes": 4530063,
+          "peak_bytes": 4537432
+        },
+        {
+          "step": 2900,
+          "current_bytes": 4605637,
+          "peak_bytes": 4612213
+        },
+        {
+          "step": 2950,
+          "current_bytes": 4685719,
+          "peak_bytes": 4693088
+        },
+        {
+          "step": 3000,
+          "current_bytes": 4761219,
+          "peak_bytes": 4767792
+        },
+        {
+          "step": 3050,
+          "current_bytes": 4840904,
+          "peak_bytes": 4848273
+        },
+        {
+          "step": 3100,
+          "current_bytes": 4916381,
+          "peak_bytes": 4922972
+        },
+        {
+          "step": 3150,
+          "current_bytes": 4996416,
+          "peak_bytes": 5003785
+        },
+        {
+          "step": 3200,
+          "current_bytes": 5073463,
+          "peak_bytes": 5080033
+        },
+        {
+          "step": 3250,
+          "current_bytes": 5153379,
+          "peak_bytes": 5160748
+        },
+        {
+          "step": 3300,
+          "current_bytes": 5228996,
+          "peak_bytes": 5235587
+        },
+        {
+          "step": 3350,
+          "current_bytes": 5308963,
+          "peak_bytes": 5316332
+        },
+        {
+          "step": 3400,
+          "current_bytes": 5384779,
+          "peak_bytes": 5391358
+        },
+        {
+          "step": 3450,
+          "current_bytes": 5465081,
+          "peak_bytes": 5472450
+        },
+        {
+          "step": 3500,
+          "current_bytes": 5540829,
+          "peak_bytes": 5547382
+        },
+        {
+          "step": 3550,
+          "current_bytes": 5620989,
+          "peak_bytes": 5628358
+        },
+        {
+          "step": 3600,
+          "current_bytes": 5697886,
+          "peak_bytes": 5704460
+        },
+        {
+          "step": 3650,
+          "current_bytes": 5829882,
+          "peak_bytes": 5864258
+        },
+        {
+          "step": 3700,
+          "current_bytes": 5904893,
+          "peak_bytes": 5911464
+        },
+        {
+          "step": 3750,
+          "current_bytes": 5985024,
+          "peak_bytes": 5992393
+        },
+        {
+          "step": 3800,
+          "current_bytes": 6061129,
+          "peak_bytes": 6067693
+        },
+        {
+          "step": 3850,
+          "current_bytes": 6141387,
+          "peak_bytes": 6148756
+        },
+        {
+          "step": 3900,
+          "current_bytes": 6217054,
+          "peak_bytes": 6223634
+        },
+        {
+          "step": 3950,
+          "current_bytes": 6297298,
+          "peak_bytes": 6304667
+        },
+        {
+          "step": 4000,
+          "current_bytes": 6372660,
+          "peak_bytes": 6379224
+        },
+        {
+          "step": 4050,
+          "current_bytes": 6454647,
+          "peak_bytes": 6462016
+        },
+        {
+          "step": 4100,
+          "current_bytes": 6530041,
+          "peak_bytes": 6536617
+        },
+        {
+          "step": 4150,
+          "current_bytes": 6610290,
+          "peak_bytes": 6617659
+        },
+        {
+          "step": 4200,
+          "current_bytes": 6685448,
+          "peak_bytes": 6692027
+        },
+        {
+          "step": 4250,
+          "current_bytes": 6765402,
+          "peak_bytes": 6772771
+        },
+        {
+          "step": 4300,
+          "current_bytes": 6840879,
+          "peak_bytes": 6847446
+        },
+        {
+          "step": 4350,
+          "current_bytes": 6921142,
+          "peak_bytes": 6928511
+        },
+        {
+          "step": 4400,
+          "current_bytes": 7092845,
+          "peak_bytes": 7100214
+        },
+        {
+          "step": 4450,
+          "current_bytes": 7351406,
+          "peak_bytes": 7358775
+        },
+        {
+          "step": 4500,
+          "current_bytes": 7600306,
+          "peak_bytes": 7607859
+        },
+        {
+          "step": 4550,
+          "current_bytes": 7848604,
+          "peak_bytes": 7856157
+        },
+        {
+          "step": 4600,
+          "current_bytes": 8096805,
+          "peak_bytes": 8104358
+        },
+        {
+          "step": 4650,
+          "current_bytes": 8372120,
+          "peak_bytes": 8379673
+        },
+        {
+          "step": 4700,
+          "current_bytes": 8620593,
+          "peak_bytes": 8628146
+        },
+        {
+          "step": 4750,
+          "current_bytes": 8868900,
+          "peak_bytes": 8876453
+        },
+        {
+          "step": 4800,
+          "current_bytes": 9117689,
+          "peak_bytes": 9125242
+        },
+        {
+          "step": 4850,
+          "current_bytes": 9366445,
+          "peak_bytes": 9373998
+        },
+        {
+          "step": 4900,
+          "current_bytes": 9614576,
+          "peak_bytes": 9622129
+        },
+        {
+          "step": 4950,
+          "current_bytes": 9862823,
+          "peak_bytes": 9870376
+        },
+        {
+          "step": 5000,
+          "current_bytes": 10111499,
+          "peak_bytes": 10119052
+        },
+        {
+          "step": 5050,
+          "current_bytes": 10360114,
+          "peak_bytes": 10367667
+        },
+        {
+          "step": 5100,
+          "current_bytes": 10608832,
+          "peak_bytes": 10616385
+        },
+        {
+          "step": 5150,
+          "current_bytes": 10857932,
+          "peak_bytes": 10865485
+        },
+        {
+          "step": 5200,
+          "current_bytes": 11107183,
+          "peak_bytes": 11114736
+        },
+        {
+          "step": 5250,
+          "current_bytes": 11355907,
+          "peak_bytes": 11363460
+        },
+        {
+          "step": 5300,
+          "current_bytes": 11604038,
+          "peak_bytes": 11611591
+        },
+        {
+          "step": 5350,
+          "current_bytes": 11854013,
+          "peak_bytes": 11861566
+        },
+        {
+          "step": 5400,
+          "current_bytes": 12102693,
+          "peak_bytes": 12110246
+        },
+        {
+          "step": 5450,
+          "current_bytes": 12343472,
+          "peak_bytes": 12351025
+        },
+        {
+          "step": 5500,
+          "current_bytes": 12592957,
+          "peak_bytes": 12600510
+        },
+        {
+          "step": 5550,
+          "current_bytes": 12841732,
+          "peak_bytes": 12849285
+        },
+        {
+          "step": 5600,
+          "current_bytes": 13091085,
+          "peak_bytes": 13098638
+        },
+        {
+          "step": 5650,
+          "current_bytes": 13340252,
+          "peak_bytes": 13347805
+        },
+        {
+          "step": 5700,
+          "current_bytes": 13588729,
+          "peak_bytes": 13596282
+        },
+        {
+          "step": 5750,
+          "current_bytes": 13838034,
+          "peak_bytes": 13845587
+        },
+        {
+          "step": 5800,
+          "current_bytes": 14086963,
+          "peak_bytes": 14094516
+        },
+        {
+          "step": 5850,
+          "current_bytes": 14336081,
+          "peak_bytes": 14343634
+        },
+        {
+          "step": 5900,
+          "current_bytes": 14584433,
+          "peak_bytes": 14591986
+        },
+        {
+          "step": 5950,
+          "current_bytes": 14828466,
+          "peak_bytes": 14836019
+        },
+        {
+          "step": 6000,
+          "current_bytes": 15076907,
+          "peak_bytes": 15084460
+        },
+        {
+          "step": 6050,
+          "current_bytes": 15376679,
+          "peak_bytes": 15384232
+        },
+        {
+          "step": 6100,
+          "current_bytes": 15624464,
+          "peak_bytes": 15632017
+        },
+        {
+          "step": 6150,
+          "current_bytes": 15873273,
+          "peak_bytes": 15880826
+        },
+        {
+          "step": 6200,
+          "current_bytes": 16119437,
+          "peak_bytes": 16126990
+        },
+        {
+          "step": 6250,
+          "current_bytes": 16368011,
+          "peak_bytes": 16375564
+        },
+        {
+          "step": 6300,
+          "current_bytes": 16617077,
+          "peak_bytes": 16624630
+        },
+        {
+          "step": 6350,
+          "current_bytes": 16865900,
+          "peak_bytes": 16873453
+        },
+        {
+          "step": 6400,
+          "current_bytes": 17112264,
+          "peak_bytes": 17119817
+        },
+        {
+          "step": 6450,
+          "current_bytes": 17356347,
+          "peak_bytes": 17363900
+        },
+        {
+          "step": 6500,
+          "current_bytes": 17602736,
+          "peak_bytes": 17610289
+        },
+        {
+          "step": 6550,
+          "current_bytes": 17847739,
+          "peak_bytes": 17855292
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 3280,
+        "total_s": 0.078074,
+        "mean_s": 2.4e-05,
+        "min_s": 1.5e-05,
+        "max_s": 0.008846
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 3280,
+        "total_s": 1.19129,
+        "mean_s": 0.000363,
+        "min_s": 0.000312,
+        "max_s": 0.002052
+      },
+      "query": {
+        "operation": "query",
+        "count": 3282,
+        "total_s": 0.001471,
+        "mean_s": 0.0,
+        "min_s": 0.0,
+        "max_s": 5e-06
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.0195,
+      "query_success_rate": 0.0195,
+      "nonempty_success_rate": 0.0195,
+      "reconstruction_quality": 0.0195,
+      "semantic_reconstruction_quality": 0.0195,
+      "info_preservation_ratio": 0.0
+    },
+    "evictions": 6472,
+    "text_pairs": []
+  },
+  {
+    "backend": "lru-summary",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 7,
+      "response_tokens": 256,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 3280,
+      "tree_depth": 7,
+      "elapsed_seconds": 1.2379,
+      "answer_length": 9277,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 19308261,
+      "run_peak_bytes": 17897163,
+      "final_size": 64,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 82439,
+          "peak_bytes": 89808
+        },
+        {
+          "step": 100,
+          "current_bytes": 162519,
+          "peak_bytes": 169154
+        },
+        {
+          "step": 150,
+          "current_bytes": 247605,
+          "peak_bytes": 254974
+        },
+        {
+          "step": 200,
+          "current_bytes": 322302,
+          "peak_bytes": 328902
+        },
+        {
+          "step": 250,
+          "current_bytes": 407568,
+          "peak_bytes": 414937
+        },
+        {
+          "step": 300,
+          "current_bytes": 481994,
+          "peak_bytes": 488623
+        },
+        {
+          "step": 350,
+          "current_bytes": 562731,
+          "peak_bytes": 570100
+        },
+        {
+          "step": 400,
+          "current_bytes": 636589,
+          "peak_bytes": 643236
+        },
+        {
+          "step": 450,
+          "current_bytes": 715888,
+          "peak_bytes": 723257
+        },
+        {
+          "step": 500,
+          "current_bytes": 803336,
+          "peak_bytes": 809992
+        },
+        {
+          "step": 550,
+          "current_bytes": 881757,
+          "peak_bytes": 889126
+        },
+        {
+          "step": 600,
+          "current_bytes": 955790,
+          "peak_bytes": 962407
+        },
+        {
+          "step": 650,
+          "current_bytes": 1034712,
+          "peak_bytes": 1042081
+        },
+        {
+          "step": 700,
+          "current_bytes": 1112160,
+          "peak_bytes": 1118819
+        },
+        {
+          "step": 750,
+          "current_bytes": 1190856,
+          "peak_bytes": 1198225
+        },
+        {
+          "step": 800,
+          "current_bytes": 1264749,
+          "peak_bytes": 1271402
+        },
+        {
+          "step": 850,
+          "current_bytes": 1343604,
+          "peak_bytes": 1350973
+        },
+        {
+          "step": 900,
+          "current_bytes": 1417425,
+          "peak_bytes": 1424084
+        },
+        {
+          "step": 950,
+          "current_bytes": 1522728,
+          "peak_bytes": 1530097
+        },
+        {
+          "step": 1000,
+          "current_bytes": 1596395,
+          "peak_bytes": 1603058
+        },
+        {
+          "step": 1050,
+          "current_bytes": 1675451,
+          "peak_bytes": 1682820
+        },
+        {
+          "step": 1100,
+          "current_bytes": 1749235,
+          "peak_bytes": 1755894
+        },
+        {
+          "step": 1150,
+          "current_bytes": 1827945,
+          "peak_bytes": 1835314
+        },
+        {
+          "step": 1200,
+          "current_bytes": 1902185,
+          "peak_bytes": 1908829
+        },
+        {
+          "step": 1250,
+          "current_bytes": 1980546,
+          "peak_bytes": 1987915
+        },
+        {
+          "step": 1300,
+          "current_bytes": 2054640,
+          "peak_bytes": 2061297
+        },
+        {
+          "step": 1350,
+          "current_bytes": 2133955,
+          "peak_bytes": 2141324
+        },
+        {
+          "step": 1400,
+          "current_bytes": 2214479,
+          "peak_bytes": 2221114
+        },
+        {
+          "step": 1450,
+          "current_bytes": 2292440,
+          "peak_bytes": 2299809
+        },
+        {
+          "step": 1500,
+          "current_bytes": 2366357,
+          "peak_bytes": 2372995
+        },
+        {
+          "step": 1550,
+          "current_bytes": 2445824,
+          "peak_bytes": 2453193
+        },
+        {
+          "step": 1600,
+          "current_bytes": 2519486,
+          "peak_bytes": 2526151
+        },
+        {
+          "step": 1650,
+          "current_bytes": 2598142,
+          "peak_bytes": 2605511
+        },
+        {
+          "step": 1700,
+          "current_bytes": 2671791,
+          "peak_bytes": 2678432
+        },
+        {
+          "step": 1750,
+          "current_bytes": 2751225,
+          "peak_bytes": 2758594
+        },
+        {
+          "step": 1800,
+          "current_bytes": 2825035,
+          "peak_bytes": 2831685
+        },
+        {
+          "step": 1850,
+          "current_bytes": 2955263,
+          "peak_bytes": 2962632
+        },
+        {
+          "step": 1900,
+          "current_bytes": 3029091,
+          "peak_bytes": 3035704
+        },
+        {
+          "step": 1950,
+          "current_bytes": 3108766,
+          "peak_bytes": 3116135
+        },
+        {
+          "step": 2000,
+          "current_bytes": 3182717,
+          "peak_bytes": 3189356
+        },
+        {
+          "step": 2050,
+          "current_bytes": 3260653,
+          "peak_bytes": 3268022
+        },
+        {
+          "step": 2100,
+          "current_bytes": 3334808,
+          "peak_bytes": 3341452
+        },
+        {
+          "step": 2150,
+          "current_bytes": 3413198,
+          "peak_bytes": 3420567
+        },
+        {
+          "step": 2200,
+          "current_bytes": 3486992,
+          "peak_bytes": 3493624
+        },
+        {
+          "step": 2250,
+          "current_bytes": 3566239,
+          "peak_bytes": 3573608
+        },
+        {
+          "step": 2300,
+          "current_bytes": 3639884,
+          "peak_bytes": 3646528
+        },
+        {
+          "step": 2350,
+          "current_bytes": 3718319,
+          "peak_bytes": 3725688
+        },
+        {
+          "step": 2400,
+          "current_bytes": 3792125,
+          "peak_bytes": 3798754
+        },
+        {
+          "step": 2450,
+          "current_bytes": 3871100,
+          "peak_bytes": 3878469
+        },
+        {
+          "step": 2500,
+          "current_bytes": 3946196,
+          "peak_bytes": 3952842
+        },
+        {
+          "step": 2550,
+          "current_bytes": 4024536,
+          "peak_bytes": 4031905
+        },
+        {
+          "step": 2600,
+          "current_bytes": 4098504,
+          "peak_bytes": 4105125
+        },
+        {
+          "step": 2650,
+          "current_bytes": 4177146,
+          "peak_bytes": 4184515
+        },
+        {
+          "step": 2700,
+          "current_bytes": 4251336,
+          "peak_bytes": 4257989
+        },
+        {
+          "step": 2750,
+          "current_bytes": 4342500,
+          "peak_bytes": 4349869
+        },
+        {
+          "step": 2800,
+          "current_bytes": 4416217,
+          "peak_bytes": 4422820
+        },
+        {
+          "step": 2850,
+          "current_bytes": 4495465,
+          "peak_bytes": 4502834
+        },
+        {
+          "step": 2900,
+          "current_bytes": 4569375,
+          "peak_bytes": 4576013
+        },
+        {
+          "step": 2950,
+          "current_bytes": 4647567,
+          "peak_bytes": 4654936
+        },
+        {
+          "step": 3000,
+          "current_bytes": 4721312,
+          "peak_bytes": 4727947
+        },
+        {
+          "step": 3050,
+          "current_bytes": 4799527,
+          "peak_bytes": 4806896
+        },
+        {
+          "step": 3100,
+          "current_bytes": 4873541,
+          "peak_bytes": 4880194
+        },
+        {
+          "step": 3150,
+          "current_bytes": 4951905,
+          "peak_bytes": 4959274
+        },
+        {
+          "step": 3200,
+          "current_bytes": 5027551,
+          "peak_bytes": 5034183
+        },
+        {
+          "step": 3250,
+          "current_bytes": 5106271,
+          "peak_bytes": 5113640
+        },
+        {
+          "step": 3300,
+          "current_bytes": 5179741,
+          "peak_bytes": 5186394
+        },
+        {
+          "step": 3350,
+          "current_bytes": 5258099,
+          "peak_bytes": 5265468
+        },
+        {
+          "step": 3400,
+          "current_bytes": 5332306,
+          "peak_bytes": 5338947
+        },
+        {
+          "step": 3450,
+          "current_bytes": 5411425,
+          "peak_bytes": 5418794
+        },
+        {
+          "step": 3500,
+          "current_bytes": 5485721,
+          "peak_bytes": 5492336
+        },
+        {
+          "step": 3550,
+          "current_bytes": 5563858,
+          "peak_bytes": 5571227
+        },
+        {
+          "step": 3600,
+          "current_bytes": 5639686,
+          "peak_bytes": 5646322
+        },
+        {
+          "step": 3650,
+          "current_bytes": 5822128,
+          "peak_bytes": 5856616
+        },
+        {
+          "step": 3700,
+          "current_bytes": 5895563,
+          "peak_bytes": 5902196
+        },
+        {
+          "step": 3750,
+          "current_bytes": 5973928,
+          "peak_bytes": 5981297
+        },
+        {
+          "step": 3800,
+          "current_bytes": 6047641,
+          "peak_bytes": 6054267
+        },
+        {
+          "step": 3850,
+          "current_bytes": 6125916,
+          "peak_bytes": 6133285
+        },
+        {
+          "step": 3900,
+          "current_bytes": 6200152,
+          "peak_bytes": 6206794
+        },
+        {
+          "step": 3950,
+          "current_bytes": 6279008,
+          "peak_bytes": 6286377
+        },
+        {
+          "step": 4000,
+          "current_bytes": 6352599,
+          "peak_bytes": 6359225
+        },
+        {
+          "step": 4050,
+          "current_bytes": 6434719,
+          "peak_bytes": 6442088
+        },
+        {
+          "step": 4100,
+          "current_bytes": 6510092,
+          "peak_bytes": 6516666
+        },
+        {
+          "step": 4150,
+          "current_bytes": 6589892,
+          "peak_bytes": 6597261
+        },
+        {
+          "step": 4200,
+          "current_bytes": 6665260,
+          "peak_bytes": 6671837
+        },
+        {
+          "step": 4250,
+          "current_bytes": 6745267,
+          "peak_bytes": 6752636
+        },
+        {
+          "step": 4300,
+          "current_bytes": 6820368,
+          "peak_bytes": 6826933
+        },
+        {
+          "step": 4350,
+          "current_bytes": 6900630,
+          "peak_bytes": 6907999
+        },
+        {
+          "step": 4400,
+          "current_bytes": 7071530,
+          "peak_bytes": 7078899
+        },
+        {
+          "step": 4450,
+          "current_bytes": 7329212,
+          "peak_bytes": 7336581
+        },
+        {
+          "step": 4500,
+          "current_bytes": 7577565,
+          "peak_bytes": 7585118
+        },
+        {
+          "step": 4550,
+          "current_bytes": 7826781,
+          "peak_bytes": 7834334
+        },
+        {
+          "step": 4600,
+          "current_bytes": 8075927,
+          "peak_bytes": 8083480
+        },
+        {
+          "step": 4650,
+          "current_bytes": 8351067,
+          "peak_bytes": 8358620
+        },
+        {
+          "step": 4700,
+          "current_bytes": 8600011,
+          "peak_bytes": 8607564
+        },
+        {
+          "step": 4750,
+          "current_bytes": 8848696,
+          "peak_bytes": 8856249
+        },
+        {
+          "step": 4800,
+          "current_bytes": 9098004,
+          "peak_bytes": 9105557
+        },
+        {
+          "step": 4850,
+          "current_bytes": 9346456,
+          "peak_bytes": 9354009
+        },
+        {
+          "step": 4900,
+          "current_bytes": 9596045,
+          "peak_bytes": 9603598
+        },
+        {
+          "step": 4950,
+          "current_bytes": 9844837,
+          "peak_bytes": 9852390
+        },
+        {
+          "step": 5000,
+          "current_bytes": 10093312,
+          "peak_bytes": 10100865
+        },
+        {
+          "step": 5050,
+          "current_bytes": 10341852,
+          "peak_bytes": 10349405
+        },
+        {
+          "step": 5100,
+          "current_bytes": 10590500,
+          "peak_bytes": 10598053
+        },
+        {
+          "step": 5150,
+          "current_bytes": 10839207,
+          "peak_bytes": 10846760
+        },
+        {
+          "step": 5200,
+          "current_bytes": 11087821,
+          "peak_bytes": 11095374
+        },
+        {
+          "step": 5250,
+          "current_bytes": 11336662,
+          "peak_bytes": 11344215
+        },
+        {
+          "step": 5300,
+          "current_bytes": 11586328,
+          "peak_bytes": 11593881
+        },
+        {
+          "step": 5350,
+          "current_bytes": 11834562,
+          "peak_bytes": 11842115
+        },
+        {
+          "step": 5400,
+          "current_bytes": 12082787,
+          "peak_bytes": 12090340
+        },
+        {
+          "step": 5450,
+          "current_bytes": 12324050,
+          "peak_bytes": 12331603
+        },
+        {
+          "step": 5500,
+          "current_bytes": 12572725,
+          "peak_bytes": 12580278
+        },
+        {
+          "step": 5550,
+          "current_bytes": 12820911,
+          "peak_bytes": 12828464
+        },
+        {
+          "step": 5600,
+          "current_bytes": 13069640,
+          "peak_bytes": 13077193
+        },
+        {
+          "step": 5650,
+          "current_bytes": 13318740,
+          "peak_bytes": 13326293
+        },
+        {
+          "step": 5700,
+          "current_bytes": 13568685,
+          "peak_bytes": 13576238
+        },
+        {
+          "step": 5750,
+          "current_bytes": 13816760,
+          "peak_bytes": 13824313
+        },
+        {
+          "step": 5800,
+          "current_bytes": 14065515,
+          "peak_bytes": 14073068
+        },
+        {
+          "step": 5850,
+          "current_bytes": 14314664,
+          "peak_bytes": 14322217
+        },
+        {
+          "step": 5900,
+          "current_bytes": 14563780,
+          "peak_bytes": 14571333
+        },
+        {
+          "step": 5950,
+          "current_bytes": 14807927,
+          "peak_bytes": 14815480
+        },
+        {
+          "step": 6000,
+          "current_bytes": 15056624,
+          "peak_bytes": 15064177
+        },
+        {
+          "step": 6050,
+          "current_bytes": 15356597,
+          "peak_bytes": 15364150
+        },
+        {
+          "step": 6100,
+          "current_bytes": 15605793,
+          "peak_bytes": 15613346
+        },
+        {
+          "step": 6150,
+          "current_bytes": 15855176,
+          "peak_bytes": 15862729
+        },
+        {
+          "step": 6200,
+          "current_bytes": 16100802,
+          "peak_bytes": 16108355
+        },
+        {
+          "step": 6250,
+          "current_bytes": 16349686,
+          "peak_bytes": 16357239
+        },
+        {
+          "step": 6300,
+          "current_bytes": 16598390,
+          "peak_bytes": 16605943
+        },
+        {
+          "step": 6350,
+          "current_bytes": 16846487,
+          "peak_bytes": 16854040
+        },
+        {
+          "step": 6400,
+          "current_bytes": 17092573,
+          "peak_bytes": 17100126
+        },
+        {
+          "step": 6450,
+          "current_bytes": 17339265,
+          "peak_bytes": 17346818
+        },
+        {
+          "step": 6500,
+          "current_bytes": 17586550,
+          "peak_bytes": 17594103
+        },
+        {
+          "step": 6550,
+          "current_bytes": 17833238,
+          "peak_bytes": 17840791
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 3280,
+        "total_s": 0.065639,
+        "mean_s": 2e-05,
+        "min_s": 1.5e-05,
+        "max_s": 0.000244
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 3280,
+        "total_s": 1.106731,
+        "mean_s": 0.000337,
+        "min_s": 0.000309,
+        "max_s": 0.00243
+      },
+      "query": {
+        "operation": "query",
+        "count": 3282,
+        "total_s": 0.002585,
+        "mean_s": 1e-06,
+        "min_s": 0.0,
+        "max_s": 2.6e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.0195,
+      "query_success_rate": 0.0195,
+      "nonempty_success_rate": 0.0195,
+      "reconstruction_quality": 0.0195,
+      "semantic_reconstruction_quality": 0.0195,
+      "info_preservation_ratio": 0.0
+    },
+    "evictions": 6472,
+    "text_pairs": []
+  },
+  {
+    "backend": "tiered",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 7,
+      "response_tokens": 256,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 3280,
+      "tree_depth": 7,
+      "elapsed_seconds": 1.2845,
+      "answer_length": 9308,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 21113694,
+      "run_peak_bytes": 19771987,
+      "final_size": 64,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 82510,
+          "peak_bytes": 89879
+        },
+        {
+          "step": 100,
+          "current_bytes": 167790,
+          "peak_bytes": 174017
+        },
+        {
+          "step": 150,
+          "current_bytes": 266538,
+          "peak_bytes": 273699
+        },
+        {
+          "step": 200,
+          "current_bytes": 353913,
+          "peak_bytes": 360177
+        },
+        {
+          "step": 250,
+          "current_bytes": 450134,
+          "peak_bytes": 457295
+        },
+        {
+          "step": 300,
+          "current_bytes": 538613,
+          "peak_bytes": 544906
+        },
+        {
+          "step": 350,
+          "current_bytes": 630647,
+          "peak_bytes": 637808
+        },
+        {
+          "step": 400,
+          "current_bytes": 715091,
+          "peak_bytes": 721402
+        },
+        {
+          "step": 450,
+          "current_bytes": 805330,
+          "peak_bytes": 812491
+        },
+        {
+          "step": 500,
+          "current_bytes": 910149,
+          "peak_bytes": 916469
+        },
+        {
+          "step": 550,
+          "current_bytes": 999887,
+          "peak_bytes": 1007048
+        },
+        {
+          "step": 600,
+          "current_bytes": 1084624,
+          "peak_bytes": 1090905
+        },
+        {
+          "step": 650,
+          "current_bytes": 1174895,
+          "peak_bytes": 1182056
+        },
+        {
+          "step": 700,
+          "current_bytes": 1262826,
+          "peak_bytes": 1269149
+        },
+        {
+          "step": 750,
+          "current_bytes": 1352957,
+          "peak_bytes": 1360118
+        },
+        {
+          "step": 800,
+          "current_bytes": 1437629,
+          "peak_bytes": 1443946
+        },
+        {
+          "step": 850,
+          "current_bytes": 1527558,
+          "peak_bytes": 1534719
+        },
+        {
+          "step": 900,
+          "current_bytes": 1625011,
+          "peak_bytes": 1631334
+        },
+        {
+          "step": 950,
+          "current_bytes": 1741276,
+          "peak_bytes": 1748437
+        },
+        {
+          "step": 1000,
+          "current_bytes": 1825691,
+          "peak_bytes": 1832018
+        },
+        {
+          "step": 1050,
+          "current_bytes": 1916071,
+          "peak_bytes": 1923232
+        },
+        {
+          "step": 1100,
+          "current_bytes": 2000710,
+          "peak_bytes": 2007033
+        },
+        {
+          "step": 1150,
+          "current_bytes": 2090608,
+          "peak_bytes": 2097769
+        },
+        {
+          "step": 1200,
+          "current_bytes": 2176234,
+          "peak_bytes": 2182542
+        },
+        {
+          "step": 1250,
+          "current_bytes": 2266589,
+          "peak_bytes": 2273750
+        },
+        {
+          "step": 1300,
+          "current_bytes": 2351276,
+          "peak_bytes": 2357597
+        },
+        {
+          "step": 1350,
+          "current_bytes": 2442384,
+          "peak_bytes": 2449545
+        },
+        {
+          "step": 1400,
+          "current_bytes": 2533524,
+          "peak_bytes": 2539823
+        },
+        {
+          "step": 1450,
+          "current_bytes": 2623677,
+          "peak_bytes": 2630838
+        },
+        {
+          "step": 1500,
+          "current_bytes": 2707996,
+          "peak_bytes": 2714298
+        },
+        {
+          "step": 1550,
+          "current_bytes": 2798143,
+          "peak_bytes": 2805304
+        },
+        {
+          "step": 1600,
+          "current_bytes": 2882852,
+          "peak_bytes": 2889181
+        },
+        {
+          "step": 1650,
+          "current_bytes": 2998603,
+          "peak_bytes": 3012500
+        },
+        {
+          "step": 1700,
+          "current_bytes": 3083424,
+          "peak_bytes": 3089729
+        },
+        {
+          "step": 1750,
+          "current_bytes": 3174095,
+          "peak_bytes": 3181256
+        },
+        {
+          "step": 1800,
+          "current_bytes": 3258672,
+          "peak_bytes": 3264986
+        },
+        {
+          "step": 1850,
+          "current_bytes": 3400281,
+          "peak_bytes": 3407442
+        },
+        {
+          "step": 1900,
+          "current_bytes": 3484864,
+          "peak_bytes": 3491141
+        },
+        {
+          "step": 1950,
+          "current_bytes": 3575220,
+          "peak_bytes": 3582381
+        },
+        {
+          "step": 2000,
+          "current_bytes": 3659832,
+          "peak_bytes": 3666135
+        },
+        {
+          "step": 2050,
+          "current_bytes": 3749415,
+          "peak_bytes": 3756576
+        },
+        {
+          "step": 2100,
+          "current_bytes": 3833928,
+          "peak_bytes": 3840236
+        },
+        {
+          "step": 2150,
+          "current_bytes": 3923386,
+          "peak_bytes": 3930547
+        },
+        {
+          "step": 2200,
+          "current_bytes": 4007850,
+          "peak_bytes": 4014146
+        },
+        {
+          "step": 2250,
+          "current_bytes": 4098815,
+          "peak_bytes": 4105976
+        },
+        {
+          "step": 2300,
+          "current_bytes": 4183327,
+          "peak_bytes": 4189635
+        },
+        {
+          "step": 2350,
+          "current_bytes": 4272739,
+          "peak_bytes": 4279900
+        },
+        {
+          "step": 2400,
+          "current_bytes": 4357655,
+          "peak_bytes": 4363948
+        },
+        {
+          "step": 2450,
+          "current_bytes": 4447278,
+          "peak_bytes": 4454439
+        },
+        {
+          "step": 2500,
+          "current_bytes": 4533031,
+          "peak_bytes": 4539341
+        },
+        {
+          "step": 2550,
+          "current_bytes": 4622935,
+          "peak_bytes": 4630096
+        },
+        {
+          "step": 2600,
+          "current_bytes": 4707671,
+          "peak_bytes": 4713956
+        },
+        {
+          "step": 2650,
+          "current_bytes": 4797060,
+          "peak_bytes": 4804221
+        },
+        {
+          "step": 2700,
+          "current_bytes": 4881915,
+          "peak_bytes": 4888232
+        },
+        {
+          "step": 2750,
+          "current_bytes": 4984429,
+          "peak_bytes": 4991590
+        },
+        {
+          "step": 2800,
+          "current_bytes": 5069315,
+          "peak_bytes": 5075582
+        },
+        {
+          "step": 2850,
+          "current_bytes": 5160787,
+          "peak_bytes": 5167948
+        },
+        {
+          "step": 2900,
+          "current_bytes": 5245418,
+          "peak_bytes": 5251720
+        },
+        {
+          "step": 2950,
+          "current_bytes": 5334696,
+          "peak_bytes": 5341857
+        },
+        {
+          "step": 3000,
+          "current_bytes": 5419723,
+          "peak_bytes": 5426022
+        },
+        {
+          "step": 3050,
+          "current_bytes": 5509575,
+          "peak_bytes": 5516736
+        },
+        {
+          "step": 3100,
+          "current_bytes": 5594356,
+          "peak_bytes": 5600673
+        },
+        {
+          "step": 3150,
+          "current_bytes": 5684179,
+          "peak_bytes": 5691340
+        },
+        {
+          "step": 3200,
+          "current_bytes": 5770363,
+          "peak_bytes": 5776659
+        },
+        {
+          "step": 3250,
+          "current_bytes": 5911920,
+          "peak_bytes": 5919081
+        },
+        {
+          "step": 3300,
+          "current_bytes": 5996532,
+          "peak_bytes": 6002849
+        },
+        {
+          "step": 3350,
+          "current_bytes": 6086544,
+          "peak_bytes": 6093705
+        },
+        {
+          "step": 3400,
+          "current_bytes": 6171507,
+          "peak_bytes": 6177812
+        },
+        {
+          "step": 3450,
+          "current_bytes": 6261345,
+          "peak_bytes": 6268506
+        },
+        {
+          "step": 3500,
+          "current_bytes": 6346004,
+          "peak_bytes": 6352283
+        },
+        {
+          "step": 3550,
+          "current_bytes": 6435577,
+          "peak_bytes": 6442738
+        },
+        {
+          "step": 3600,
+          "current_bytes": 6521641,
+          "peak_bytes": 6527941
+        },
+        {
+          "step": 3650,
+          "current_bytes": 6715791,
+          "peak_bytes": 6747982
+        },
+        {
+          "step": 3700,
+          "current_bytes": 6800261,
+          "peak_bytes": 6806558
+        },
+        {
+          "step": 3750,
+          "current_bytes": 6890536,
+          "peak_bytes": 6897697
+        },
+        {
+          "step": 3800,
+          "current_bytes": 6974781,
+          "peak_bytes": 6981071
+        },
+        {
+          "step": 3850,
+          "current_bytes": 7064758,
+          "peak_bytes": 7071919
+        },
+        {
+          "step": 3900,
+          "current_bytes": 7149262,
+          "peak_bytes": 7155568
+        },
+        {
+          "step": 3950,
+          "current_bytes": 7239248,
+          "peak_bytes": 7246409
+        },
+        {
+          "step": 4000,
+          "current_bytes": 7323519,
+          "peak_bytes": 7329809
+        },
+        {
+          "step": 4050,
+          "current_bytes": 7416683,
+          "peak_bytes": 7423844
+        },
+        {
+          "step": 4100,
+          "current_bytes": 7503189,
+          "peak_bytes": 7509427
+        },
+        {
+          "step": 4150,
+          "current_bytes": 7594531,
+          "peak_bytes": 7601692
+        },
+        {
+          "step": 4200,
+          "current_bytes": 7680738,
+          "peak_bytes": 7686979
+        },
+        {
+          "step": 4250,
+          "current_bytes": 7772099,
+          "peak_bytes": 7779260
+        },
+        {
+          "step": 4300,
+          "current_bytes": 7857928,
+          "peak_bytes": 7864157
+        },
+        {
+          "step": 4350,
+          "current_bytes": 7949443,
+          "peak_bytes": 7956604
+        },
+        {
+          "step": 4400,
+          "current_bytes": 8133453,
+          "peak_bytes": 8140614
+        },
+        {
+          "step": 4450,
+          "current_bytes": 8398516,
+          "peak_bytes": 8405917
+        },
+        {
+          "step": 4500,
+          "current_bytes": 8663141,
+          "peak_bytes": 8670606
+        },
+        {
+          "step": 4550,
+          "current_bytes": 8928865,
+          "peak_bytes": 8936330
+        },
+        {
+          "step": 4600,
+          "current_bytes": 9194938,
+          "peak_bytes": 9202403
+        },
+        {
+          "step": 4650,
+          "current_bytes": 9486137,
+          "peak_bytes": 9493602
+        },
+        {
+          "step": 4700,
+          "current_bytes": 9751467,
+          "peak_bytes": 9758932
+        },
+        {
+          "step": 4750,
+          "current_bytes": 10016930,
+          "peak_bytes": 10024395
+        },
+        {
+          "step": 4800,
+          "current_bytes": 10282671,
+          "peak_bytes": 10290136
+        },
+        {
+          "step": 4850,
+          "current_bytes": 10548309,
+          "peak_bytes": 10555774
+        },
+        {
+          "step": 4900,
+          "current_bytes": 10813970,
+          "peak_bytes": 10821435
+        },
+        {
+          "step": 4950,
+          "current_bytes": 11079898,
+          "peak_bytes": 11087363
+        },
+        {
+          "step": 5000,
+          "current_bytes": 11345735,
+          "peak_bytes": 11353200
+        },
+        {
+          "step": 5050,
+          "current_bytes": 11610619,
+          "peak_bytes": 11618084
+        },
+        {
+          "step": 5100,
+          "current_bytes": 11875697,
+          "peak_bytes": 11883162
+        },
+        {
+          "step": 5150,
+          "current_bytes": 12141382,
+          "peak_bytes": 12148847
+        },
+        {
+          "step": 5200,
+          "current_bytes": 12407078,
+          "peak_bytes": 12414543
+        },
+        {
+          "step": 5250,
+          "current_bytes": 12672439,
+          "peak_bytes": 12679904
+        },
+        {
+          "step": 5300,
+          "current_bytes": 12938186,
+          "peak_bytes": 12945651
+        },
+        {
+          "step": 5350,
+          "current_bytes": 13203257,
+          "peak_bytes": 13210722
+        },
+        {
+          "step": 5400,
+          "current_bytes": 13468299,
+          "peak_bytes": 13475764
+        },
+        {
+          "step": 5450,
+          "current_bytes": 13725263,
+          "peak_bytes": 13732728
+        },
+        {
+          "step": 5500,
+          "current_bytes": 13990319,
+          "peak_bytes": 13997784
+        },
+        {
+          "step": 5550,
+          "current_bytes": 14255989,
+          "peak_bytes": 14263454
+        },
+        {
+          "step": 5600,
+          "current_bytes": 14521181,
+          "peak_bytes": 14528646
+        },
+        {
+          "step": 5650,
+          "current_bytes": 14787406,
+          "peak_bytes": 14794871
+        },
+        {
+          "step": 5700,
+          "current_bytes": 15052814,
+          "peak_bytes": 15060279
+        },
+        {
+          "step": 5750,
+          "current_bytes": 15317219,
+          "peak_bytes": 15324684
+        },
+        {
+          "step": 5800,
+          "current_bytes": 15582654,
+          "peak_bytes": 15590119
+        },
+        {
+          "step": 5850,
+          "current_bytes": 15848542,
+          "peak_bytes": 15856007
+        },
+        {
+          "step": 5900,
+          "current_bytes": 16114033,
+          "peak_bytes": 16121498
+        },
+        {
+          "step": 5950,
+          "current_bytes": 16376170,
+          "peak_bytes": 16383635
+        },
+        {
+          "step": 6000,
+          "current_bytes": 16641584,
+          "peak_bytes": 16649049
+        },
+        {
+          "step": 6050,
+          "current_bytes": 16959020,
+          "peak_bytes": 16966485
+        },
+        {
+          "step": 6100,
+          "current_bytes": 17224803,
+          "peak_bytes": 17232268
+        },
+        {
+          "step": 6150,
+          "current_bytes": 17489799,
+          "peak_bytes": 17497264
+        },
+        {
+          "step": 6200,
+          "current_bytes": 17752643,
+          "peak_bytes": 17760108
+        },
+        {
+          "step": 6250,
+          "current_bytes": 18017940,
+          "peak_bytes": 18025405
+        },
+        {
+          "step": 6300,
+          "current_bytes": 18283468,
+          "peak_bytes": 18290933
+        },
+        {
+          "step": 6350,
+          "current_bytes": 18651481,
+          "peak_bytes": 18658946
+        },
+        {
+          "step": 6400,
+          "current_bytes": 18914867,
+          "peak_bytes": 18922332
+        },
+        {
+          "step": 6450,
+          "current_bytes": 19178119,
+          "peak_bytes": 19185584
+        },
+        {
+          "step": 6500,
+          "current_bytes": 19441313,
+          "peak_bytes": 19448778
+        },
+        {
+          "step": 6550,
+          "current_bytes": 19704126,
+          "peak_bytes": 19711591
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 3280,
+        "total_s": 0.070895,
+        "mean_s": 2.2e-05,
+        "min_s": 1.5e-05,
+        "max_s": 0.000455
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 3280,
+        "total_s": 1.143809,
+        "mean_s": 0.000349,
+        "min_s": 0.000319,
+        "max_s": 0.001584
+      },
+      "query": {
+        "operation": "query",
+        "count": 3282,
+        "total_s": 0.007772,
+        "mean_s": 2e-06,
+        "min_s": 1e-06,
+        "max_s": 2.9e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.0195,
+      "query_success_rate": 1.0,
+      "nonempty_success_rate": 0.0195,
+      "reconstruction_quality": 0.0195,
+      "semantic_reconstruction_quality": 0.0195,
+      "info_preservation_ratio": 0.0
+    },
+    "evictions": 6472,
+    "text_pairs": []
+  },
+  {
+    "backend": "fifo",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 7,
+      "response_tokens": 256,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 3280,
+      "tree_depth": 7,
+      "elapsed_seconds": 1.3115,
+      "answer_length": 9335,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 19210361,
+      "run_peak_bytes": 17795341,
+      "final_size": 64,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 81245,
+          "peak_bytes": 88614
+        },
+        {
+          "step": 100,
+          "current_bytes": 160510,
+          "peak_bytes": 167081
+        },
+        {
+          "step": 150,
+          "current_bytes": 243882,
+          "peak_bytes": 251251
+        },
+        {
+          "step": 200,
+          "current_bytes": 318706,
+          "peak_bytes": 325306
+        },
+        {
+          "step": 250,
+          "current_bytes": 400585,
+          "peak_bytes": 407954
+        },
+        {
+          "step": 300,
+          "current_bytes": 475052,
+          "peak_bytes": 481681
+        },
+        {
+          "step": 350,
+          "current_bytes": 556185,
+          "peak_bytes": 563554
+        },
+        {
+          "step": 400,
+          "current_bytes": 630188,
+          "peak_bytes": 636835
+        },
+        {
+          "step": 450,
+          "current_bytes": 708953,
+          "peak_bytes": 716322
+        },
+        {
+          "step": 500,
+          "current_bytes": 789685,
+          "peak_bytes": 796341
+        },
+        {
+          "step": 550,
+          "current_bytes": 868642,
+          "peak_bytes": 876011
+        },
+        {
+          "step": 600,
+          "current_bytes": 942287,
+          "peak_bytes": 948904
+        },
+        {
+          "step": 650,
+          "current_bytes": 1021361,
+          "peak_bytes": 1028730
+        },
+        {
+          "step": 700,
+          "current_bytes": 1098332,
+          "peak_bytes": 1104991
+        },
+        {
+          "step": 750,
+          "current_bytes": 1177206,
+          "peak_bytes": 1184575
+        },
+        {
+          "step": 800,
+          "current_bytes": 1251355,
+          "peak_bytes": 1258008
+        },
+        {
+          "step": 850,
+          "current_bytes": 1329840,
+          "peak_bytes": 1337209
+        },
+        {
+          "step": 900,
+          "current_bytes": 1403453,
+          "peak_bytes": 1410112
+        },
+        {
+          "step": 950,
+          "current_bytes": 1495564,
+          "peak_bytes": 1502933
+        },
+        {
+          "step": 1000,
+          "current_bytes": 1569322,
+          "peak_bytes": 1575985
+        },
+        {
+          "step": 1050,
+          "current_bytes": 1648328,
+          "peak_bytes": 1655697
+        },
+        {
+          "step": 1100,
+          "current_bytes": 1721998,
+          "peak_bytes": 1728657
+        },
+        {
+          "step": 1150,
+          "current_bytes": 1800748,
+          "peak_bytes": 1808117
+        },
+        {
+          "step": 1200,
+          "current_bytes": 1875147,
+          "peak_bytes": 1881791
+        },
+        {
+          "step": 1250,
+          "current_bytes": 1953243,
+          "peak_bytes": 1960612
+        },
+        {
+          "step": 1300,
+          "current_bytes": 2027112,
+          "peak_bytes": 2033769
+        },
+        {
+          "step": 1350,
+          "current_bytes": 2106066,
+          "peak_bytes": 2113435
+        },
+        {
+          "step": 1400,
+          "current_bytes": 2186279,
+          "peak_bytes": 2192914
+        },
+        {
+          "step": 1450,
+          "current_bytes": 2264688,
+          "peak_bytes": 2272057
+        },
+        {
+          "step": 1500,
+          "current_bytes": 2338139,
+          "peak_bytes": 2344777
+        },
+        {
+          "step": 1550,
+          "current_bytes": 2417482,
+          "peak_bytes": 2424851
+        },
+        {
+          "step": 1600,
+          "current_bytes": 2491138,
+          "peak_bytes": 2497803
+        },
+        {
+          "step": 1650,
+          "current_bytes": 2569036,
+          "peak_bytes": 2576405
+        },
+        {
+          "step": 1700,
+          "current_bytes": 2642825,
+          "peak_bytes": 2649466
+        },
+        {
+          "step": 1750,
+          "current_bytes": 2722159,
+          "peak_bytes": 2729528
+        },
+        {
+          "step": 1800,
+          "current_bytes": 2795910,
+          "peak_bytes": 2802560
+        },
+        {
+          "step": 1850,
+          "current_bytes": 2900684,
+          "peak_bytes": 2908053
+        },
+        {
+          "step": 1900,
+          "current_bytes": 2974364,
+          "peak_bytes": 2980977
+        },
+        {
+          "step": 1950,
+          "current_bytes": 3053567,
+          "peak_bytes": 3060936
+        },
+        {
+          "step": 2000,
+          "current_bytes": 3127784,
+          "peak_bytes": 3134423
+        },
+        {
+          "step": 2050,
+          "current_bytes": 3205920,
+          "peak_bytes": 3213289
+        },
+        {
+          "step": 2100,
+          "current_bytes": 3279802,
+          "peak_bytes": 3286446
+        },
+        {
+          "step": 2150,
+          "current_bytes": 3357718,
+          "peak_bytes": 3365087
+        },
+        {
+          "step": 2200,
+          "current_bytes": 3431752,
+          "peak_bytes": 3438384
+        },
+        {
+          "step": 2250,
+          "current_bytes": 3511489,
+          "peak_bytes": 3518858
+        },
+        {
+          "step": 2300,
+          "current_bytes": 3585527,
+          "peak_bytes": 3592171
+        },
+        {
+          "step": 2350,
+          "current_bytes": 3664010,
+          "peak_bytes": 3671379
+        },
+        {
+          "step": 2400,
+          "current_bytes": 3738192,
+          "peak_bytes": 3744821
+        },
+        {
+          "step": 2450,
+          "current_bytes": 3816749,
+          "peak_bytes": 3824118
+        },
+        {
+          "step": 2500,
+          "current_bytes": 3891595,
+          "peak_bytes": 3898241
+        },
+        {
+          "step": 2550,
+          "current_bytes": 3970041,
+          "peak_bytes": 3977410
+        },
+        {
+          "step": 2600,
+          "current_bytes": 4044029,
+          "peak_bytes": 4050650
+        },
+        {
+          "step": 2650,
+          "current_bytes": 4122582,
+          "peak_bytes": 4129951
+        },
+        {
+          "step": 2700,
+          "current_bytes": 4196574,
+          "peak_bytes": 4203227
+        },
+        {
+          "step": 2750,
+          "current_bytes": 4287672,
+          "peak_bytes": 4295041
+        },
+        {
+          "step": 2800,
+          "current_bytes": 4361828,
+          "peak_bytes": 4368431
+        },
+        {
+          "step": 2850,
+          "current_bytes": 4442021,
+          "peak_bytes": 4449390
+        },
+        {
+          "step": 2900,
+          "current_bytes": 4516033,
+          "peak_bytes": 4522671
+        },
+        {
+          "step": 2950,
+          "current_bytes": 4594408,
+          "peak_bytes": 4601777
+        },
+        {
+          "step": 3000,
+          "current_bytes": 4668294,
+          "peak_bytes": 4674929
+        },
+        {
+          "step": 3050,
+          "current_bytes": 4746741,
+          "peak_bytes": 4754110
+        },
+        {
+          "step": 3100,
+          "current_bytes": 4820444,
+          "peak_bytes": 4827097
+        },
+        {
+          "step": 3150,
+          "current_bytes": 4898852,
+          "peak_bytes": 4906221
+        },
+        {
+          "step": 3200,
+          "current_bytes": 4974686,
+          "peak_bytes": 4981318
+        },
+        {
+          "step": 3250,
+          "current_bytes": 5053139,
+          "peak_bytes": 5060508
+        },
+        {
+          "step": 3300,
+          "current_bytes": 5126753,
+          "peak_bytes": 5133406
+        },
+        {
+          "step": 3350,
+          "current_bytes": 5205493,
+          "peak_bytes": 5212862
+        },
+        {
+          "step": 3400,
+          "current_bytes": 5279423,
+          "peak_bytes": 5286064
+        },
+        {
+          "step": 3450,
+          "current_bytes": 5357948,
+          "peak_bytes": 5365317
+        },
+        {
+          "step": 3500,
+          "current_bytes": 5432109,
+          "peak_bytes": 5438724
+        },
+        {
+          "step": 3550,
+          "current_bytes": 5510832,
+          "peak_bytes": 5518201
+        },
+        {
+          "step": 3600,
+          "current_bytes": 5585989,
+          "peak_bytes": 5592625
+        },
+        {
+          "step": 3650,
+          "current_bytes": 5716511,
+          "peak_bytes": 5750947
+        },
+        {
+          "step": 3700,
+          "current_bytes": 5790336,
+          "peak_bytes": 5796969
+        },
+        {
+          "step": 3750,
+          "current_bytes": 5868537,
+          "peak_bytes": 5875906
+        },
+        {
+          "step": 3800,
+          "current_bytes": 5942955,
+          "peak_bytes": 5949581
+        },
+        {
+          "step": 3850,
+          "current_bytes": 6021091,
+          "peak_bytes": 6028460
+        },
+        {
+          "step": 3900,
+          "current_bytes": 6095104,
+          "peak_bytes": 6101746
+        },
+        {
+          "step": 3950,
+          "current_bytes": 6173370,
+          "peak_bytes": 6180739
+        },
+        {
+          "step": 4000,
+          "current_bytes": 6247420,
+          "peak_bytes": 6254046
+        },
+        {
+          "step": 4050,
+          "current_bytes": 6329507,
+          "peak_bytes": 6336876
+        },
+        {
+          "step": 4100,
+          "current_bytes": 6404311,
+          "peak_bytes": 6410885
+        },
+        {
+          "step": 4150,
+          "current_bytes": 6484118,
+          "peak_bytes": 6491487
+        },
+        {
+          "step": 4200,
+          "current_bytes": 6559670,
+          "peak_bytes": 6566247
+        },
+        {
+          "step": 4250,
+          "current_bytes": 6639720,
+          "peak_bytes": 6647089
+        },
+        {
+          "step": 4300,
+          "current_bytes": 6715247,
+          "peak_bytes": 6721812
+        },
+        {
+          "step": 4350,
+          "current_bytes": 6795699,
+          "peak_bytes": 6803068
+        },
+        {
+          "step": 4400,
+          "current_bytes": 6967304,
+          "peak_bytes": 6974673
+        },
+        {
+          "step": 4450,
+          "current_bytes": 7224724,
+          "peak_bytes": 7232093
+        },
+        {
+          "step": 4500,
+          "current_bytes": 7473538,
+          "peak_bytes": 7480907
+        },
+        {
+          "step": 4550,
+          "current_bytes": 7722058,
+          "peak_bytes": 7729427
+        },
+        {
+          "step": 4600,
+          "current_bytes": 7971029,
+          "peak_bytes": 7978398
+        },
+        {
+          "step": 4650,
+          "current_bytes": 8245320,
+          "peak_bytes": 8252689
+        },
+        {
+          "step": 4700,
+          "current_bytes": 8494595,
+          "peak_bytes": 8501964
+        },
+        {
+          "step": 4750,
+          "current_bytes": 8742867,
+          "peak_bytes": 8750236
+        },
+        {
+          "step": 4800,
+          "current_bytes": 8991363,
+          "peak_bytes": 8998732
+        },
+        {
+          "step": 4850,
+          "current_bytes": 9240492,
+          "peak_bytes": 9247861
+        },
+        {
+          "step": 4900,
+          "current_bytes": 9489428,
+          "peak_bytes": 9496797
+        },
+        {
+          "step": 4950,
+          "current_bytes": 9738436,
+          "peak_bytes": 9745805
+        },
+        {
+          "step": 5000,
+          "current_bytes": 9987696,
+          "peak_bytes": 9995065
+        },
+        {
+          "step": 5050,
+          "current_bytes": 10236414,
+          "peak_bytes": 10243783
+        },
+        {
+          "step": 5100,
+          "current_bytes": 10485396,
+          "peak_bytes": 10492765
+        },
+        {
+          "step": 5150,
+          "current_bytes": 10733385,
+          "peak_bytes": 10740754
+        },
+        {
+          "step": 5200,
+          "current_bytes": 10982047,
+          "peak_bytes": 10989416
+        },
+        {
+          "step": 5250,
+          "current_bytes": 11231044,
+          "peak_bytes": 11238413
+        },
+        {
+          "step": 5300,
+          "current_bytes": 11479670,
+          "peak_bytes": 11487039
+        },
+        {
+          "step": 5350,
+          "current_bytes": 11729304,
+          "peak_bytes": 11736673
+        },
+        {
+          "step": 5400,
+          "current_bytes": 11978117,
+          "peak_bytes": 11985486
+        },
+        {
+          "step": 5450,
+          "current_bytes": 12219481,
+          "peak_bytes": 12226850
+        },
+        {
+          "step": 5500,
+          "current_bytes": 12468375,
+          "peak_bytes": 12475744
+        },
+        {
+          "step": 5550,
+          "current_bytes": 12718070,
+          "peak_bytes": 12725439
+        },
+        {
+          "step": 5600,
+          "current_bytes": 12967412,
+          "peak_bytes": 12974781
+        },
+        {
+          "step": 5650,
+          "current_bytes": 13215961,
+          "peak_bytes": 13223330
+        },
+        {
+          "step": 5700,
+          "current_bytes": 13464740,
+          "peak_bytes": 13472109
+        },
+        {
+          "step": 5750,
+          "current_bytes": 13713483,
+          "peak_bytes": 13720852
+        },
+        {
+          "step": 5800,
+          "current_bytes": 13962464,
+          "peak_bytes": 13969833
+        },
+        {
+          "step": 5850,
+          "current_bytes": 14210949,
+          "peak_bytes": 14218318
+        },
+        {
+          "step": 5900,
+          "current_bytes": 14460200,
+          "peak_bytes": 14467569
+        },
+        {
+          "step": 5950,
+          "current_bytes": 14704585,
+          "peak_bytes": 14711954
+        },
+        {
+          "step": 6000,
+          "current_bytes": 14953956,
+          "peak_bytes": 14961325
+        },
+        {
+          "step": 6050,
+          "current_bytes": 15254640,
+          "peak_bytes": 15262009
+        },
+        {
+          "step": 6100,
+          "current_bytes": 15503552,
+          "peak_bytes": 15510921
+        },
+        {
+          "step": 6150,
+          "current_bytes": 15752387,
+          "peak_bytes": 15759756
+        },
+        {
+          "step": 6200,
+          "current_bytes": 15998572,
+          "peak_bytes": 16005941
+        },
+        {
+          "step": 6250,
+          "current_bytes": 16247298,
+          "peak_bytes": 16254667
+        },
+        {
+          "step": 6300,
+          "current_bytes": 16495228,
+          "peak_bytes": 16502597
+        },
+        {
+          "step": 6350,
+          "current_bytes": 16743586,
+          "peak_bytes": 16750955
+        },
+        {
+          "step": 6400,
+          "current_bytes": 16990059,
+          "peak_bytes": 16997428
+        },
+        {
+          "step": 6450,
+          "current_bytes": 17236286,
+          "peak_bytes": 17243655
+        },
+        {
+          "step": 6500,
+          "current_bytes": 17482143,
+          "peak_bytes": 17489696
+        },
+        {
+          "step": 6550,
+          "current_bytes": 17731347,
+          "peak_bytes": 17738900
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 3280,
+        "total_s": 0.068171,
+        "mean_s": 2.1e-05,
+        "min_s": 1.5e-05,
+        "max_s": 0.000193
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 3280,
+        "total_s": 1.171308,
+        "mean_s": 0.000357,
+        "min_s": 0.000306,
+        "max_s": 0.001624
+      },
+      "query": {
+        "operation": "query",
+        "count": 3282,
+        "total_s": 0.000852,
+        "mean_s": 0.0,
+        "min_s": 0.0,
+        "max_s": 1.7e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.0195,
+      "query_success_rate": 0.0195,
+      "nonempty_success_rate": 0.0195,
+      "reconstruction_quality": 0.0195,
+      "semantic_reconstruction_quality": 0.0195,
+      "info_preservation_ratio": 0.0
+    },
+    "evictions": 3216,
+    "text_pairs": []
+  },
+  {
+    "backend": "random",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 7,
+      "response_tokens": 256,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 3280,
+      "tree_depth": 7,
+      "elapsed_seconds": 1.2117,
+      "answer_length": 9275,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 19236903,
+      "run_peak_bytes": 17789630,
+      "final_size": 64,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 79683,
+          "peak_bytes": 87052
+        },
+        {
+          "step": 100,
+          "current_bytes": 157692,
+          "peak_bytes": 164265
+        },
+        {
+          "step": 150,
+          "current_bytes": 239982,
+          "peak_bytes": 247351
+        },
+        {
+          "step": 200,
+          "current_bytes": 314150,
+          "peak_bytes": 320688
+        },
+        {
+          "step": 250,
+          "current_bytes": 396250,
+          "peak_bytes": 403619
+        },
+        {
+          "step": 300,
+          "current_bytes": 470727,
+          "peak_bytes": 477358
+        },
+        {
+          "step": 350,
+          "current_bytes": 551209,
+          "peak_bytes": 558578
+        },
+        {
+          "step": 400,
+          "current_bytes": 624806,
+          "peak_bytes": 631455
+        },
+        {
+          "step": 450,
+          "current_bytes": 703646,
+          "peak_bytes": 711015
+        },
+        {
+          "step": 500,
+          "current_bytes": 784111,
+          "peak_bytes": 790769
+        },
+        {
+          "step": 550,
+          "current_bytes": 862817,
+          "peak_bytes": 870186
+        },
+        {
+          "step": 600,
+          "current_bytes": 936123,
+          "peak_bytes": 942742
+        },
+        {
+          "step": 650,
+          "current_bytes": 1015361,
+          "peak_bytes": 1022730
+        },
+        {
+          "step": 700,
+          "current_bytes": 1092264,
+          "peak_bytes": 1098925
+        },
+        {
+          "step": 750,
+          "current_bytes": 1171040,
+          "peak_bytes": 1178409
+        },
+        {
+          "step": 800,
+          "current_bytes": 1244598,
+          "peak_bytes": 1251253
+        },
+        {
+          "step": 850,
+          "current_bytes": 1323681,
+          "peak_bytes": 1331050
+        },
+        {
+          "step": 900,
+          "current_bytes": 1397572,
+          "peak_bytes": 1404233
+        },
+        {
+          "step": 950,
+          "current_bytes": 1489683,
+          "peak_bytes": 1497052
+        },
+        {
+          "step": 1000,
+          "current_bytes": 1563702,
+          "peak_bytes": 1570367
+        },
+        {
+          "step": 1050,
+          "current_bytes": 1642829,
+          "peak_bytes": 1650198
+        },
+        {
+          "step": 1100,
+          "current_bytes": 1716415,
+          "peak_bytes": 1723076
+        },
+        {
+          "step": 1150,
+          "current_bytes": 1794826,
+          "peak_bytes": 1802195
+        },
+        {
+          "step": 1200,
+          "current_bytes": 1868732,
+          "peak_bytes": 1875378
+        },
+        {
+          "step": 1250,
+          "current_bytes": 1947176,
+          "peak_bytes": 1954545
+        },
+        {
+          "step": 1300,
+          "current_bytes": 2021342,
+          "peak_bytes": 2028001
+        },
+        {
+          "step": 1350,
+          "current_bytes": 2099910,
+          "peak_bytes": 2107279
+        },
+        {
+          "step": 1400,
+          "current_bytes": 2180194,
+          "peak_bytes": 2186831
+        },
+        {
+          "step": 1450,
+          "current_bytes": 2258574,
+          "peak_bytes": 2265943
+        },
+        {
+          "step": 1500,
+          "current_bytes": 2332512,
+          "peak_bytes": 2339152
+        },
+        {
+          "step": 1550,
+          "current_bytes": 2412111,
+          "peak_bytes": 2419480
+        },
+        {
+          "step": 1600,
+          "current_bytes": 2485822,
+          "peak_bytes": 2492489
+        },
+        {
+          "step": 1650,
+          "current_bytes": 2564892,
+          "peak_bytes": 2572261
+        },
+        {
+          "step": 1700,
+          "current_bytes": 2638814,
+          "peak_bytes": 2645457
+        },
+        {
+          "step": 1750,
+          "current_bytes": 2718222,
+          "peak_bytes": 2725591
+        },
+        {
+          "step": 1800,
+          "current_bytes": 2792167,
+          "peak_bytes": 2798819
+        },
+        {
+          "step": 1850,
+          "current_bytes": 2896285,
+          "peak_bytes": 2903654
+        },
+        {
+          "step": 1900,
+          "current_bytes": 2969852,
+          "peak_bytes": 2976467
+        },
+        {
+          "step": 1950,
+          "current_bytes": 3049298,
+          "peak_bytes": 3056667
+        },
+        {
+          "step": 2000,
+          "current_bytes": 3122940,
+          "peak_bytes": 3129581
+        },
+        {
+          "step": 2050,
+          "current_bytes": 3201090,
+          "peak_bytes": 3208459
+        },
+        {
+          "step": 2100,
+          "current_bytes": 3275168,
+          "peak_bytes": 3281814
+        },
+        {
+          "step": 2150,
+          "current_bytes": 3353698,
+          "peak_bytes": 3361067
+        },
+        {
+          "step": 2200,
+          "current_bytes": 3427354,
+          "peak_bytes": 3433988
+        },
+        {
+          "step": 2250,
+          "current_bytes": 3506781,
+          "peak_bytes": 3514150
+        },
+        {
+          "step": 2300,
+          "current_bytes": 3580930,
+          "peak_bytes": 3587576
+        },
+        {
+          "step": 2350,
+          "current_bytes": 3659204,
+          "peak_bytes": 3666573
+        },
+        {
+          "step": 2400,
+          "current_bytes": 3732935,
+          "peak_bytes": 3739566
+        },
+        {
+          "step": 2450,
+          "current_bytes": 3811334,
+          "peak_bytes": 3818703
+        },
+        {
+          "step": 2500,
+          "current_bytes": 3885945,
+          "peak_bytes": 3892593
+        },
+        {
+          "step": 2550,
+          "current_bytes": 3964057,
+          "peak_bytes": 3971426
+        },
+        {
+          "step": 2600,
+          "current_bytes": 4038010,
+          "peak_bytes": 4044633
+        },
+        {
+          "step": 2650,
+          "current_bytes": 4115724,
+          "peak_bytes": 4123093
+        },
+        {
+          "step": 2700,
+          "current_bytes": 4189168,
+          "peak_bytes": 4195823
+        },
+        {
+          "step": 2750,
+          "current_bytes": 4280208,
+          "peak_bytes": 4287577
+        },
+        {
+          "step": 2800,
+          "current_bytes": 4354083,
+          "peak_bytes": 4360688
+        },
+        {
+          "step": 2850,
+          "current_bytes": 4434287,
+          "peak_bytes": 4441656
+        },
+        {
+          "step": 2900,
+          "current_bytes": 4507949,
+          "peak_bytes": 4514589
+        },
+        {
+          "step": 2950,
+          "current_bytes": 4586500,
+          "peak_bytes": 4593869
+        },
+        {
+          "step": 3000,
+          "current_bytes": 4660110,
+          "peak_bytes": 4666747
+        },
+        {
+          "step": 3050,
+          "current_bytes": 4739102,
+          "peak_bytes": 4746471
+        },
+        {
+          "step": 3100,
+          "current_bytes": 4813002,
+          "peak_bytes": 4819657
+        },
+        {
+          "step": 3150,
+          "current_bytes": 4892080,
+          "peak_bytes": 4899449
+        },
+        {
+          "step": 3200,
+          "current_bytes": 4967981,
+          "peak_bytes": 4974615
+        },
+        {
+          "step": 3250,
+          "current_bytes": 5046323,
+          "peak_bytes": 5053692
+        },
+        {
+          "step": 3300,
+          "current_bytes": 5119974,
+          "peak_bytes": 5126629
+        },
+        {
+          "step": 3350,
+          "current_bytes": 5198227,
+          "peak_bytes": 5205596
+        },
+        {
+          "step": 3400,
+          "current_bytes": 5272003,
+          "peak_bytes": 5278646
+        },
+        {
+          "step": 3450,
+          "current_bytes": 5350560,
+          "peak_bytes": 5357929
+        },
+        {
+          "step": 3500,
+          "current_bytes": 5424412,
+          "peak_bytes": 5431029
+        },
+        {
+          "step": 3550,
+          "current_bytes": 5502849,
+          "peak_bytes": 5510218
+        },
+        {
+          "step": 3600,
+          "current_bytes": 5578475,
+          "peak_bytes": 5585113
+        },
+        {
+          "step": 3650,
+          "current_bytes": 5708980,
+          "peak_bytes": 5743693
+        },
+        {
+          "step": 3700,
+          "current_bytes": 5782975,
+          "peak_bytes": 5789610
+        },
+        {
+          "step": 3750,
+          "current_bytes": 5862230,
+          "peak_bytes": 5869599
+        },
+        {
+          "step": 3800,
+          "current_bytes": 5936098,
+          "peak_bytes": 5942726
+        },
+        {
+          "step": 3850,
+          "current_bytes": 6014390,
+          "peak_bytes": 6021759
+        },
+        {
+          "step": 3900,
+          "current_bytes": 6088024,
+          "peak_bytes": 6094668
+        },
+        {
+          "step": 3950,
+          "current_bytes": 6166485,
+          "peak_bytes": 6173854
+        },
+        {
+          "step": 4000,
+          "current_bytes": 6240657,
+          "peak_bytes": 6247285
+        },
+        {
+          "step": 4050,
+          "current_bytes": 6322800,
+          "peak_bytes": 6330169
+        },
+        {
+          "step": 4100,
+          "current_bytes": 6398095,
+          "peak_bytes": 6404671
+        },
+        {
+          "step": 4150,
+          "current_bytes": 6478283,
+          "peak_bytes": 6485652
+        },
+        {
+          "step": 4200,
+          "current_bytes": 6553771,
+          "peak_bytes": 6560350
+        },
+        {
+          "step": 4250,
+          "current_bytes": 6633531,
+          "peak_bytes": 6640900
+        },
+        {
+          "step": 4300,
+          "current_bytes": 6708928,
+          "peak_bytes": 6715495
+        },
+        {
+          "step": 4350,
+          "current_bytes": 6788641,
+          "peak_bytes": 6796010
+        },
+        {
+          "step": 4400,
+          "current_bytes": 6959531,
+          "peak_bytes": 6966900
+        },
+        {
+          "step": 4450,
+          "current_bytes": 7216941,
+          "peak_bytes": 7224310
+        },
+        {
+          "step": 4500,
+          "current_bytes": 7466074,
+          "peak_bytes": 7473443
+        },
+        {
+          "step": 4550,
+          "current_bytes": 7714896,
+          "peak_bytes": 7722265
+        },
+        {
+          "step": 4600,
+          "current_bytes": 7964424,
+          "peak_bytes": 7971793
+        },
+        {
+          "step": 4650,
+          "current_bytes": 8238956,
+          "peak_bytes": 8246325
+        },
+        {
+          "step": 4700,
+          "current_bytes": 8489176,
+          "peak_bytes": 8496545
+        },
+        {
+          "step": 4750,
+          "current_bytes": 8737681,
+          "peak_bytes": 8745050
+        },
+        {
+          "step": 4800,
+          "current_bytes": 8985633,
+          "peak_bytes": 8993002
+        },
+        {
+          "step": 4850,
+          "current_bytes": 9235231,
+          "peak_bytes": 9242600
+        },
+        {
+          "step": 4900,
+          "current_bytes": 9483863,
+          "peak_bytes": 9491232
+        },
+        {
+          "step": 4950,
+          "current_bytes": 9733396,
+          "peak_bytes": 9740765
+        },
+        {
+          "step": 5000,
+          "current_bytes": 9981914,
+          "peak_bytes": 9989283
+        },
+        {
+          "step": 5050,
+          "current_bytes": 10230928,
+          "peak_bytes": 10238297
+        },
+        {
+          "step": 5100,
+          "current_bytes": 10479659,
+          "peak_bytes": 10487028
+        },
+        {
+          "step": 5150,
+          "current_bytes": 10728515,
+          "peak_bytes": 10735884
+        },
+        {
+          "step": 5200,
+          "current_bytes": 10978089,
+          "peak_bytes": 10985458
+        },
+        {
+          "step": 5250,
+          "current_bytes": 11226635,
+          "peak_bytes": 11234004
+        },
+        {
+          "step": 5300,
+          "current_bytes": 11475075,
+          "peak_bytes": 11482444
+        },
+        {
+          "step": 5350,
+          "current_bytes": 11723765,
+          "peak_bytes": 11731134
+        },
+        {
+          "step": 5400,
+          "current_bytes": 11973536,
+          "peak_bytes": 11980905
+        },
+        {
+          "step": 5450,
+          "current_bytes": 12214923,
+          "peak_bytes": 12222292
+        },
+        {
+          "step": 5500,
+          "current_bytes": 12463654,
+          "peak_bytes": 12471023
+        },
+        {
+          "step": 5550,
+          "current_bytes": 12712763,
+          "peak_bytes": 12720132
+        },
+        {
+          "step": 5600,
+          "current_bytes": 12961134,
+          "peak_bytes": 12968503
+        },
+        {
+          "step": 5650,
+          "current_bytes": 13209948,
+          "peak_bytes": 13217317
+        },
+        {
+          "step": 5700,
+          "current_bytes": 13459996,
+          "peak_bytes": 13467365
+        },
+        {
+          "step": 5750,
+          "current_bytes": 13709735,
+          "peak_bytes": 13717104
+        },
+        {
+          "step": 5800,
+          "current_bytes": 13958330,
+          "peak_bytes": 13965699
+        },
+        {
+          "step": 5850,
+          "current_bytes": 14207005,
+          "peak_bytes": 14214374
+        },
+        {
+          "step": 5900,
+          "current_bytes": 14455836,
+          "peak_bytes": 14463205
+        },
+        {
+          "step": 5950,
+          "current_bytes": 14700016,
+          "peak_bytes": 14707385
+        },
+        {
+          "step": 6000,
+          "current_bytes": 14948711,
+          "peak_bytes": 14956080
+        },
+        {
+          "step": 6050,
+          "current_bytes": 15249263,
+          "peak_bytes": 15256632
+        },
+        {
+          "step": 6100,
+          "current_bytes": 15497511,
+          "peak_bytes": 15504880
+        },
+        {
+          "step": 6150,
+          "current_bytes": 15746541,
+          "peak_bytes": 15753910
+        },
+        {
+          "step": 6200,
+          "current_bytes": 15993261,
+          "peak_bytes": 16000630
+        },
+        {
+          "step": 6250,
+          "current_bytes": 16242522,
+          "peak_bytes": 16249891
+        },
+        {
+          "step": 6300,
+          "current_bytes": 16491007,
+          "peak_bytes": 16498376
+        },
+        {
+          "step": 6350,
+          "current_bytes": 16740254,
+          "peak_bytes": 16747623
+        },
+        {
+          "step": 6400,
+          "current_bytes": 16986190,
+          "peak_bytes": 16993559
+        },
+        {
+          "step": 6450,
+          "current_bytes": 17231996,
+          "peak_bytes": 17239365
+        },
+        {
+          "step": 6500,
+          "current_bytes": 17478525,
+          "peak_bytes": 17485894
+        },
+        {
+          "step": 6550,
+          "current_bytes": 17725651,
+          "peak_bytes": 17733020
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 3280,
+        "total_s": 0.067206,
+        "mean_s": 2e-05,
+        "min_s": 1.4e-05,
+        "max_s": 8.9e-05
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 3280,
+        "total_s": 1.081539,
+        "mean_s": 0.00033,
+        "min_s": 0.000307,
+        "max_s": 0.001383
+      },
+      "query": {
+        "operation": "query",
+        "count": 3282,
+        "total_s": 0.000866,
+        "mean_s": 0.0,
+        "min_s": 0.0,
+        "max_s": 1.4e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.0195,
+      "query_success_rate": 0.0195,
+      "nonempty_success_rate": 0.0195,
+      "reconstruction_quality": 0.0195,
+      "semantic_reconstruction_quality": 0.0195,
+      "info_preservation_ratio": 0.0
+    },
+    "evictions": 3216,
+    "text_pairs": []
+  },
+  {
+    "backend": "lru-summary-aw-pin",
+    "config": {
+      "question": "Survey the state of memory management in multi-agent LLM systems",
+      "branching_factor": 3,
+      "max_depth": 7,
+      "response_tokens": 256,
+      "mode": "synthetic",
+      "seed": 42
+    },
+    "task": {
+      "total_agents": 3280,
+      "tree_depth": 7,
+      "elapsed_seconds": 1.3133,
+      "answer_length": 9271,
+      "empty_generations": 0
+    },
+    "memory": {
+      "peak_bytes": 290563877,
+      "run_peak_bytes": 18152565,
+      "final_size": 64,
+      "samples": [
+        {
+          "step": 50,
+          "current_bytes": 84069,
+          "peak_bytes": 91438
+        },
+        {
+          "step": 100,
+          "current_bytes": 169560,
+          "peak_bytes": 175705
+        },
+        {
+          "step": 150,
+          "current_bytes": 264578,
+          "peak_bytes": 271795
+        },
+        {
+          "step": 200,
+          "current_bytes": 343959,
+          "peak_bytes": 350293
+        },
+        {
+          "step": 250,
+          "current_bytes": 435603,
+          "peak_bytes": 442788
+        },
+        {
+          "step": 300,
+          "current_bytes": 512865,
+          "peak_bytes": 519228
+        },
+        {
+          "step": 350,
+          "current_bytes": 595821,
+          "peak_bytes": 603070
+        },
+        {
+          "step": 400,
+          "current_bytes": 671737,
+          "peak_bytes": 678246
+        },
+        {
+          "step": 450,
+          "current_bytes": 752684,
+          "peak_bytes": 759933
+        },
+        {
+          "step": 500,
+          "current_bytes": 848211,
+          "peak_bytes": 854729
+        },
+        {
+          "step": 550,
+          "current_bytes": 928919,
+          "peak_bytes": 936168
+        },
+        {
+          "step": 600,
+          "current_bytes": 1004899,
+          "peak_bytes": 1011378
+        },
+        {
+          "step": 650,
+          "current_bytes": 1085556,
+          "peak_bytes": 1092805
+        },
+        {
+          "step": 700,
+          "current_bytes": 1164390,
+          "peak_bytes": 1170911
+        },
+        {
+          "step": 750,
+          "current_bytes": 1244891,
+          "peak_bytes": 1252140
+        },
+        {
+          "step": 800,
+          "current_bytes": 1320516,
+          "peak_bytes": 1327031
+        },
+        {
+          "step": 850,
+          "current_bytes": 1401366,
+          "peak_bytes": 1408615
+        },
+        {
+          "step": 900,
+          "current_bytes": 1476896,
+          "peak_bytes": 1483417
+        },
+        {
+          "step": 950,
+          "current_bytes": 1596683,
+          "peak_bytes": 1603932
+        },
+        {
+          "step": 1000,
+          "current_bytes": 1672566,
+          "peak_bytes": 1679091
+        },
+        {
+          "step": 1050,
+          "current_bytes": 1753664,
+          "peak_bytes": 1760913
+        },
+        {
+          "step": 1100,
+          "current_bytes": 1829613,
+          "peak_bytes": 1836134
+        },
+        {
+          "step": 1150,
+          "current_bytes": 1909995,
+          "peak_bytes": 1917244
+        },
+        {
+          "step": 1200,
+          "current_bytes": 1986100,
+          "peak_bytes": 1992606
+        },
+        {
+          "step": 1250,
+          "current_bytes": 2066403,
+          "peak_bytes": 2073652
+        },
+        {
+          "step": 1300,
+          "current_bytes": 2141773,
+          "peak_bytes": 2148292
+        },
+        {
+          "step": 1350,
+          "current_bytes": 2222524,
+          "peak_bytes": 2229773
+        },
+        {
+          "step": 1400,
+          "current_bytes": 2304627,
+          "peak_bytes": 2311124
+        },
+        {
+          "step": 1450,
+          "current_bytes": 2384988,
+          "peak_bytes": 2392237
+        },
+        {
+          "step": 1500,
+          "current_bytes": 2460478,
+          "peak_bytes": 2466978
+        },
+        {
+          "step": 1550,
+          "current_bytes": 2541701,
+          "peak_bytes": 2548950
+        },
+        {
+          "step": 1600,
+          "current_bytes": 2617061,
+          "peak_bytes": 2623588
+        },
+        {
+          "step": 1650,
+          "current_bytes": 2696928,
+          "peak_bytes": 2704177
+        },
+        {
+          "step": 1700,
+          "current_bytes": 2772704,
+          "peak_bytes": 2779207
+        },
+        {
+          "step": 1750,
+          "current_bytes": 2853788,
+          "peak_bytes": 2861037
+        },
+        {
+          "step": 1800,
+          "current_bytes": 2929702,
+          "peak_bytes": 2936214
+        },
+        {
+          "step": 1850,
+          "current_bytes": 3088026,
+          "peak_bytes": 3095275
+        },
+        {
+          "step": 1900,
+          "current_bytes": 3163186,
+          "peak_bytes": 3169661
+        },
+        {
+          "step": 1950,
+          "current_bytes": 3244903,
+          "peak_bytes": 3252152
+        },
+        {
+          "step": 2000,
+          "current_bytes": 3320446,
+          "peak_bytes": 3326947
+        },
+        {
+          "step": 2050,
+          "current_bytes": 3400848,
+          "peak_bytes": 3408097
+        },
+        {
+          "step": 2100,
+          "current_bytes": 3476547,
+          "peak_bytes": 3483053
+        },
+        {
+          "step": 2150,
+          "current_bytes": 3556677,
+          "peak_bytes": 3563926
+        },
+        {
+          "step": 2200,
+          "current_bytes": 3632334,
+          "peak_bytes": 3638828
+        },
+        {
+          "step": 2250,
+          "current_bytes": 3713895,
+          "peak_bytes": 3721144
+        },
+        {
+          "step": 2300,
+          "current_bytes": 3789757,
+          "peak_bytes": 3796263
+        },
+        {
+          "step": 2350,
+          "current_bytes": 3869759,
+          "peak_bytes": 3877008
+        },
+        {
+          "step": 2400,
+          "current_bytes": 3945408,
+          "peak_bytes": 3951899
+        },
+        {
+          "step": 2450,
+          "current_bytes": 4025932,
+          "peak_bytes": 4033181
+        },
+        {
+          "step": 2500,
+          "current_bytes": 4102328,
+          "peak_bytes": 4108836
+        },
+        {
+          "step": 2550,
+          "current_bytes": 4182960,
+          "peak_bytes": 4190209
+        },
+        {
+          "step": 2600,
+          "current_bytes": 4258179,
+          "peak_bytes": 4264662
+        },
+        {
+          "step": 2650,
+          "current_bytes": 4338416,
+          "peak_bytes": 4345665
+        },
+        {
+          "step": 2700,
+          "current_bytes": 4414248,
+          "peak_bytes": 4420763
+        },
+        {
+          "step": 2750,
+          "current_bytes": 4507487,
+          "peak_bytes": 4514736
+        },
+        {
+          "step": 2800,
+          "current_bytes": 4582732,
+          "peak_bytes": 4589197
+        },
+        {
+          "step": 2850,
+          "current_bytes": 4664475,
+          "peak_bytes": 4671724
+        },
+        {
+          "step": 2900,
+          "current_bytes": 4740586,
+          "peak_bytes": 4747086
+        },
+        {
+          "step": 2950,
+          "current_bytes": 4820986,
+          "peak_bytes": 4828235
+        },
+        {
+          "step": 3000,
+          "current_bytes": 4896522,
+          "peak_bytes": 4903019
+        },
+        {
+          "step": 3050,
+          "current_bytes": 4977138,
+          "peak_bytes": 4984387
+        },
+        {
+          "step": 3100,
+          "current_bytes": 5052736,
+          "peak_bytes": 5059251
+        },
+        {
+          "step": 3150,
+          "current_bytes": 5132973,
+          "peak_bytes": 5140222
+        },
+        {
+          "step": 3200,
+          "current_bytes": 5210088,
+          "peak_bytes": 5216582
+        },
+        {
+          "step": 3250,
+          "current_bytes": 5290314,
+          "peak_bytes": 5297563
+        },
+        {
+          "step": 3300,
+          "current_bytes": 5365967,
+          "peak_bytes": 5372482
+        },
+        {
+          "step": 3350,
+          "current_bytes": 5446080,
+          "peak_bytes": 5453329
+        },
+        {
+          "step": 3400,
+          "current_bytes": 5521989,
+          "peak_bytes": 5528492
+        },
+        {
+          "step": 3450,
+          "current_bytes": 5602302,
+          "peak_bytes": 5609551
+        },
+        {
+          "step": 3500,
+          "current_bytes": 5678197,
+          "peak_bytes": 5684674
+        },
+        {
+          "step": 3550,
+          "current_bytes": 5757920,
+          "peak_bytes": 5765169
+        },
+        {
+          "step": 3600,
+          "current_bytes": 5835298,
+          "peak_bytes": 5841796
+        },
+        {
+          "step": 3650,
+          "current_bytes": 6071544,
+          "peak_bytes": 6105708
+        },
+        {
+          "step": 3700,
+          "current_bytes": 6146862,
+          "peak_bytes": 6153357
+        },
+        {
+          "step": 3750,
+          "current_bytes": 6227412,
+          "peak_bytes": 6234661
+        },
+        {
+          "step": 3800,
+          "current_bytes": 6302843,
+          "peak_bytes": 6309331
+        },
+        {
+          "step": 3850,
+          "current_bytes": 6383231,
+          "peak_bytes": 6390480
+        },
+        {
+          "step": 3900,
+          "current_bytes": 6459249,
+          "peak_bytes": 6465753
+        },
+        {
+          "step": 3950,
+          "current_bytes": 6539642,
+          "peak_bytes": 6546891
+        },
+        {
+          "step": 4000,
+          "current_bytes": 6615258,
+          "peak_bytes": 6621746
+        },
+        {
+          "step": 4050,
+          "current_bytes": 6697695,
+          "peak_bytes": 6704944
+        },
+        {
+          "step": 4100,
+          "current_bytes": 6773115,
+          "peak_bytes": 6779615
+        },
+        {
+          "step": 4150,
+          "current_bytes": 6853493,
+          "peak_bytes": 6860742
+        },
+        {
+          "step": 4200,
+          "current_bytes": 6929127,
+          "peak_bytes": 6935630
+        },
+        {
+          "step": 4250,
+          "current_bytes": 7008910,
+          "peak_bytes": 7016159
+        },
+        {
+          "step": 4300,
+          "current_bytes": 7084271,
+          "peak_bytes": 7090762
+        },
+        {
+          "step": 4350,
+          "current_bytes": 7164809,
+          "peak_bytes": 7172058
+        },
+        {
+          "step": 4400,
+          "current_bytes": 7334819,
+          "peak_bytes": 7342252
+        },
+        {
+          "step": 4450,
+          "current_bytes": 7590089,
+          "peak_bytes": 7597522
+        },
+        {
+          "step": 4500,
+          "current_bytes": 7839824,
+          "peak_bytes": 7847377
+        },
+        {
+          "step": 4550,
+          "current_bytes": 8088859,
+          "peak_bytes": 8096412
+        },
+        {
+          "step": 4600,
+          "current_bytes": 8337391,
+          "peak_bytes": 8344944
+        },
+        {
+          "step": 4650,
+          "current_bytes": 8612318,
+          "peak_bytes": 8619871
+        },
+        {
+          "step": 4700,
+          "current_bytes": 8861142,
+          "peak_bytes": 8868695
+        },
+        {
+          "step": 4750,
+          "current_bytes": 9110154,
+          "peak_bytes": 9117707
+        },
+        {
+          "step": 4800,
+          "current_bytes": 9358647,
+          "peak_bytes": 9366200
+        },
+        {
+          "step": 4850,
+          "current_bytes": 9607166,
+          "peak_bytes": 9614719
+        },
+        {
+          "step": 4900,
+          "current_bytes": 9855855,
+          "peak_bytes": 9863408
+        },
+        {
+          "step": 4950,
+          "current_bytes": 10104546,
+          "peak_bytes": 10112099
+        },
+        {
+          "step": 5000,
+          "current_bytes": 10353276,
+          "peak_bytes": 10360829
+        },
+        {
+          "step": 5050,
+          "current_bytes": 10602261,
+          "peak_bytes": 10609814
+        },
+        {
+          "step": 5100,
+          "current_bytes": 10851277,
+          "peak_bytes": 10858830
+        },
+        {
+          "step": 5150,
+          "current_bytes": 11099988,
+          "peak_bytes": 11107541
+        },
+        {
+          "step": 5200,
+          "current_bytes": 11349459,
+          "peak_bytes": 11357012
+        },
+        {
+          "step": 5250,
+          "current_bytes": 11597386,
+          "peak_bytes": 11604939
+        },
+        {
+          "step": 5300,
+          "current_bytes": 11845641,
+          "peak_bytes": 11853194
+        },
+        {
+          "step": 5350,
+          "current_bytes": 12093945,
+          "peak_bytes": 12101498
+        },
+        {
+          "step": 5400,
+          "current_bytes": 12342730,
+          "peak_bytes": 12350283
+        },
+        {
+          "step": 5450,
+          "current_bytes": 12583447,
+          "peak_bytes": 12591000
+        },
+        {
+          "step": 5500,
+          "current_bytes": 12832736,
+          "peak_bytes": 12840289
+        },
+        {
+          "step": 5550,
+          "current_bytes": 13081545,
+          "peak_bytes": 13089098
+        },
+        {
+          "step": 5600,
+          "current_bytes": 13330189,
+          "peak_bytes": 13337742
+        },
+        {
+          "step": 5650,
+          "current_bytes": 13578931,
+          "peak_bytes": 13586484
+        },
+        {
+          "step": 5700,
+          "current_bytes": 13828274,
+          "peak_bytes": 13835827
+        },
+        {
+          "step": 5750,
+          "current_bytes": 14077034,
+          "peak_bytes": 14084587
+        },
+        {
+          "step": 5800,
+          "current_bytes": 14325445,
+          "peak_bytes": 14332998
+        },
+        {
+          "step": 5850,
+          "current_bytes": 14574496,
+          "peak_bytes": 14582049
+        },
+        {
+          "step": 5900,
+          "current_bytes": 14823320,
+          "peak_bytes": 14830873
+        },
+        {
+          "step": 5950,
+          "current_bytes": 15066981,
+          "peak_bytes": 15074534
+        },
+        {
+          "step": 6000,
+          "current_bytes": 15316979,
+          "peak_bytes": 15324532
+        },
+        {
+          "step": 6050,
+          "current_bytes": 15618571,
+          "peak_bytes": 15626124
+        },
+        {
+          "step": 6100,
+          "current_bytes": 15866557,
+          "peak_bytes": 15874110
+        },
+        {
+          "step": 6150,
+          "current_bytes": 16115497,
+          "peak_bytes": 16123050
+        },
+        {
+          "step": 6200,
+          "current_bytes": 16362107,
+          "peak_bytes": 16369660
+        },
+        {
+          "step": 6250,
+          "current_bytes": 16610439,
+          "peak_bytes": 16617992
+        },
+        {
+          "step": 6300,
+          "current_bytes": 16858902,
+          "peak_bytes": 16866455
+        },
+        {
+          "step": 6350,
+          "current_bytes": 17107236,
+          "peak_bytes": 17114789
+        },
+        {
+          "step": 6400,
+          "current_bytes": 17353473,
+          "peak_bytes": 17361026
+        },
+        {
+          "step": 6450,
+          "current_bytes": 17598312,
+          "peak_bytes": 17605865
+        },
+        {
+          "step": 6500,
+          "current_bytes": 17843043,
+          "peak_bytes": 17850596
+        },
+        {
+          "step": 6550,
+          "current_bytes": 18088614,
+          "peak_bytes": 18096167
+        }
+      ]
+    },
+    "latency": {
+      "spawn": {
+        "operation": "spawn",
+        "count": 3280,
+        "total_s": 0.10672,
+        "mean_s": 3.3e-05,
+        "min_s": 1.7e-05,
+        "max_s": 0.000166
+      },
+      "execute": {
+        "operation": "execute",
+        "count": 3280,
+        "total_s": 1.141669,
+        "mean_s": 0.000348,
+        "min_s": 0.000317,
+        "max_s": 0.001211
+      },
+      "query": {
+        "operation": "query",
+        "count": 3282,
+        "total_s": 0.049971,
+        "mean_s": 1.5e-05,
+        "min_s": 2e-06,
+        "max_s": 7.3e-05
+      }
+    },
+    "quality": {
+      "cache_hit_rate": 0.0195,
+      "query_success_rate": 1.0,
+      "nonempty_success_rate": 1.0,
+      "reconstruction_quality": 0.4637,
+      "semantic_reconstruction_quality": 0.945,
+      "info_preservation_ratio": 0.0
+    },
+    "evictions": 6473,
+    "text_pairs": []
+  }
+]

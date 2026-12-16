@@ -107,7 +107,8 @@ def experiment_quality(quick: bool = False) -> list[dict[str, Any]]:
     else:
         cache_sizes = [8, 16, 32, 64, 128, 256]
 
-    backend_names = ["bic", "lru", "lru-summary", "tiered", "fifo", "random", "unbounded"]
+    backend_names = ["bic", "lru", "lru-summary", "tiered", "fifo", "random", "unbounded",
+                     "lru-summary-aw-pin"]
     results: list[dict[str, Any]] = []
 
     config = TaskConfig(
@@ -223,7 +224,7 @@ def experiment_stress(quick: bool = False) -> list[dict[str, Any]]:
     )
 
     cache_size = 64
-    backend_names = ["bic", "lru", "lru-summary", "tiered", "fifo", "random"]
+    backend_names = ["bic", "lru", "lru-summary", "tiered", "fifo", "random", "lru-summary-aw-pin"]
     results: list[dict[str, Any]] = []
 
     expected = (3 ** (max_depth + 1) - 1) // 2

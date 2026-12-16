@@ -1,0 +1,218 @@
+[
+  {
+    "backend": "bic-aw",
+    "depth": 3,
+    "agents": 40,
+    "cache_size": 64,
+    "run_peak_bytes": 255174,
+    "final_bytes": 247829,
+    "seconds": 0.02
+  },
+  {
+    "backend": "lru",
+    "depth": 3,
+    "agents": 40,
+    "cache_size": 64,
+    "run_peak_bytes": 224279,
+    "final_bytes": 216910,
+    "seconds": 0.02
+  },
+  {
+    "backend": "lru-summary-aw-pin",
+    "depth": 3,
+    "agents": 40,
+    "cache_size": 64,
+    "run_peak_bytes": 225263,
+    "final_bytes": 217894,
+    "seconds": 0.01
+  },
+  {
+    "backend": "unbounded",
+    "depth": 3,
+    "agents": 40,
+    "cache_size": 64,
+    "run_peak_bytes": 223280,
+    "final_bytes": 215911,
+    "seconds": 0.02
+  },
+  {
+    "backend": "bic-aw",
+    "depth": 4,
+    "agents": 121,
+    "cache_size": 64,
+    "run_peak_bytes": 808674,
+    "final_bytes": 801481,
+    "seconds": 0.06
+  },
+  {
+    "backend": "lru",
+    "depth": 4,
+    "agents": 121,
+    "cache_size": 64,
+    "run_peak_bytes": 396967,
+    "final_bytes": 384178,
+    "seconds": 0.04
+  },
+  {
+    "backend": "lru-summary-aw-pin",
+    "depth": 4,
+    "agents": 121,
+    "cache_size": 64,
+    "run_peak_bytes": 533072,
+    "final_bytes": 520630,
+    "seconds": 0.04
+  },
+  {
+    "backend": "unbounded",
+    "depth": 4,
+    "agents": 121,
+    "cache_size": 64,
+    "run_peak_bytes": 685586,
+    "final_bytes": 678033,
+    "seconds": 0.04
+  },
+  {
+    "backend": "bic-aw",
+    "depth": 5,
+    "agents": 364,
+    "cache_size": 64,
+    "run_peak_bytes": 2255360,
+    "final_bytes": 2172051,
+    "seconds": 0.22
+  },
+  {
+    "backend": "lru",
+    "depth": 5,
+    "agents": 364,
+    "cache_size": 64,
+    "run_peak_bytes": 498881,
+    "final_bytes": 483629,
+    "seconds": 0.13
+  },
+  {
+    "backend": "lru-summary-aw-pin",
+    "depth": 5,
+    "agents": 364,
+    "cache_size": 64,
+    "run_peak_bytes": 775055,
+    "final_bytes": 762307,
+    "seconds": 0.14
+  },
+  {
+    "backend": "unbounded",
+    "depth": 5,
+    "agents": 364,
+    "cache_size": 64,
+    "run_peak_bytes": 2056003,
+    "final_bytes": 2048450,
+    "seconds": 0.13
+  },
+  {
+    "backend": "bic-aw",
+    "depth": 6,
+    "agents": 1093,
+    "cache_size": 64,
+    "run_peak_bytes": 3664670,
+    "final_bytes": 3645310,
+    "seconds": 0.66
+  },
+  {
+    "backend": "lru",
+    "depth": 6,
+    "agents": 1093,
+    "cache_size": 64,
+    "run_peak_bytes": 783301,
+    "final_bytes": 764726,
+    "seconds": 0.4
+  },
+  {
+    "backend": "lru-summary-aw-pin",
+    "depth": 6,
+    "agents": 1093,
+    "cache_size": 64,
+    "run_peak_bytes": 1086783,
+    "final_bytes": 1072004,
+    "seconds": 0.42
+  },
+  {
+    "backend": "unbounded",
+    "depth": 6,
+    "agents": 1093,
+    "cache_size": 64,
+    "run_peak_bytes": 6120242,
+    "final_bytes": 6112689,
+    "seconds": 0.4
+  },
+  {
+    "backend": "bic-aw",
+    "depth": 7,
+    "agents": 3280,
+    "cache_size": 64,
+    "run_peak_bytes": 5594227,
+    "final_bytes": 5443722,
+    "seconds": 2.42
+  },
+  {
+    "backend": "lru",
+    "depth": 7,
+    "agents": 3280,
+    "cache_size": 64,
+    "run_peak_bytes": 1689147,
+    "final_bytes": 1649196,
+    "seconds": 1.19
+  },
+  {
+    "backend": "lru-summary-aw-pin",
+    "depth": 7,
+    "agents": 3280,
+    "cache_size": 64,
+    "run_peak_bytes": 2157599,
+    "final_bytes": 2126013,
+    "seconds": 1.25
+  },
+  {
+    "backend": "unbounded",
+    "depth": 7,
+    "agents": 3280,
+    "cache_size": 64,
+    "run_peak_bytes": 18431119,
+    "final_bytes": 18423566,
+    "seconds": 1.26
+  },
+  {
+    "backend": "bic-aw",
+    "depth": 8,
+    "agents": 9841,
+    "cache_size": 64,
+    "run_peak_bytes": 10830452,
+    "final_bytes": 10584543,
+    "seconds": 11.61
+  },
+  {
+    "backend": "lru",
+    "depth": 8,
+    "agents": 9841,
+    "cache_size": 64,
+    "run_peak_bytes": 4513113,
+    "final_bytes": 4239240,
+    "seconds": 3.58
+  },
+  {
+    "backend": "lru-summary-aw-pin",
+    "depth": 8,
+    "agents": 9841,
+    "cache_size": 64,
+    "run_peak_bytes": 5170071,
+    "final_bytes": 4969718,
+    "seconds": 4.02
+  },
+  {
+    "backend": "unbounded",
+    "depth": 8,
+    "agents": 9841,
+    "cache_size": 64,
+    "run_peak_bytes": 55043156,
+    "final_bytes": 55035603,
+    "seconds": 3.77
+  }
+]
