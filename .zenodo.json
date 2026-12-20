@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
   "title": "Cache-Bounded State Management for Recursive LLM Agent Swarms using Deterministic Addressing and Hierarchical Summarization: code and results",
-  "description": "<p>Reference implementation of the Bounded Infinity Cache (BIC), a fixed-capacity cache for the working state of recursive multi-agent LLM systems, together with the baselines, experiment drivers, per-run result logs and the scripts that produce every table and figure of the accompanying manuscript.</p><p>The <code>experiments/results/round2</code> directory holds the GPT-5.4 runs (per-agent original and reconstructed texts included); <code>experiments/results/synthetic_fixed</code> holds the synthetic experiments. Records that predate the correction of an evaluation error are kept in <code>experiments/results/round2/superseded_stale_flag</code> with an explanatory README.</p>",
+  "description": "<p>Reference implementation of the Bounded Infinity Cache (BIC), a fixed-capacity cache for the working state of recursive multi-agent LLM systems, together with the baselines, experiment drivers, per-run result logs and the scripts that produce every table and figure of the accompanying manuscript.</p><p>The <code>experiments/results/round2</code> directory holds the GPT-5.4 runs (per-agent original and reconstructed texts included); <code>experiments/results/synthetic_fixed</code> holds the synthetic experiments. Records that predate the correction of an evaluation error are kept in <code>experiments/results/round2/superseded_stale_flag</code> with an explanatory README.</p><p>Version 0.4.0 (round-3 revision): query success is computed over the same N post-run queries as quality; the LRU-based baselines no longer evict an extra agent when a cached agent is re-inserted. <code>experiments/replay_round2.py</code> replays every logged GPT-5.4 run from its logged answers through the corrected code, with no new LLM calls; its output is in <code>experiments/results/round3_replay</code>, and the re-run synthetic experiments are in <code>experiments/results/synthetic_round3</code>.</p>",
   "creators": [
     {
       "name": "Magdy, Karim",
@@ -27,5 +27,6 @@
     "caching",
     "hierarchical summarization"
   ],
-  "access_right": "open"
+  "access_right": "open",
+  "version": "0.4.0"
 }
